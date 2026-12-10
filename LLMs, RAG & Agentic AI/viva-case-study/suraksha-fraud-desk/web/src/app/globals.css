@@ -1,0 +1,159 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+@import "shadcn/tailwind.css";
+
+@custom-variant dark (&:is(.dark *));
+
+@theme inline {
+  --font-sans: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-geist-mono), ui-monospace, monospace;
+  --font-heading: var(--font-geist), ui-sans-serif, system-ui, sans-serif;
+  --color-lr: var(--lr);
+  --color-haiku: var(--haiku);
+  --color-opus: var(--opus);
+  --color-good: var(--good);
+  --color-good-ink: var(--good-ink);
+  --color-bad: var(--bad);
+  --color-bad-ink: var(--bad-ink);
+  --color-subtle: var(--subtle);
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--lr);
+  --color-chart-2: var(--haiku);
+  --color-chart-3: var(--opus);
+  --color-chart-4: var(--foreground);
+  --color-chart-5: var(--muted-foreground);
+  --radius-sm: calc(var(--radius) * 0.6);
+  --radius-md: calc(var(--radius) * 0.8);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) * 1.4);
+  --radius-2xl: calc(var(--radius) * 1.8);
+  --radius-3xl: calc(var(--radius) * 2.2);
+  --animate-marquee: marquee 40s linear infinite;
+  @keyframes marquee {
+    to { transform: translateX(-50%); }
+  }
+}
+
+:root {
+  /* white paper, near-black ink, neutral greys; colour is reserved for the three machines and for right/wrong */
+  --background: #ffffff;
+  --foreground: #0b0d12;
+  --card: #ffffff;
+  --card-foreground: #0b0d12;
+  --popover: #ffffff;
+  --popover-foreground: #0b0d12;
+  --primary: #0b0d12;
+  --primary-foreground: #ffffff;
+  --secondary: #f4f5f7;
+  --secondary-foreground: #0b0d12;
+  --muted: #f4f5f7;
+  --muted-foreground: #5f6673;
+  --subtle: #fafafb;
+  --accent: #f4f5f7;
+  --accent-foreground: #0b0d12;
+  --destructive: #dc3c3d;
+  --border: #e8e9ed;
+  --input: #dcdee3;
+  --ring: #0b0d1240;
+  --radius: 0.625rem;
+  /* the machines: validated categorical slots, always beside a name */
+  --lr: #257de0;
+  --haiku: #f47230;
+  --opus: #00b894;
+  /* status, always with an icon and a word */
+  --good: #0aac23;
+  --good-ink: #00751a;
+  --bad: #dc3c3d;
+  --bad-ink: #b3262a;
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  html {
+    @apply scroll-smooth font-sans;
+    scroll-padding-top: 5rem;
+  }
+  body {
+    @apply bg-background text-foreground;
+    font-feature-settings: "ss01", "cv11";
+  }
+  button:not(:disabled), [role="button"]:not(:disabled) {
+    cursor: pointer;
+  }
+  ::selection {
+    background: #0b0d12;
+    color: #fff;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html { scroll-behavior: auto; }
+    *, *::before, *::after {
+      transition-duration: 0.01ms !important;
+      animation-duration: 0.01ms !important;
+    }
+  }
+}
+
+@layer components {
+  .tabular {
+    font-variant-numeric: tabular-nums;
+  }
+  /* faint engineering grid behind the hero, fading out towards the edges */
+  .bg-grid {
+    background-image:
+      linear-gradient(to right, #0b0d120a 1px, transparent 1px),
+      linear-gradient(to bottom, #0b0d120a 1px, transparent 1px);
+    background-size: 56px 56px;
+    mask-image: radial-gradient(ellipse 70% 60% at 50% 0%, #000 40%, transparent 100%);
+  }
+  /* the product frame: a hairline ring, a soft lift, a lighter inner edge */
+  .frame {
+    @apply rounded-2xl border bg-card;
+    box-shadow: 0 1px 2px #0b0d120a, 0 8px 24px -6px #0b0d1214, 0 32px 64px -24px #0b0d121f;
+  }
+  .card-soft {
+    @apply rounded-2xl border bg-card;
+    box-shadow: 0 1px 2px #0b0d1208;
+  }
+  .eyebrow-pill {
+    @apply inline-flex items-center gap-2 rounded-full border bg-background/70 px-3 py-1 text-xs font-medium text-muted-foreground backdrop-blur;
+  }
+  .section {
+    @apply mx-auto w-full max-w-6xl px-5 sm:px-8;
+  }
+  .heading-xl {
+    @apply text-[2.6rem] leading-[1.02] font-semibold tracking-[-0.045em] text-balance sm:text-6xl md:text-7xl;
+  }
+  .heading-lg {
+    @apply text-3xl leading-[1.08] font-semibold tracking-[-0.035em] text-balance sm:text-[2.6rem];
+  }
+  .lede {
+    @apply text-base leading-relaxed text-pretty text-muted-foreground sm:text-lg;
+  }
+  /* recharts: quiet axes and grid */
+  .chart-quiet .recharts-cartesian-axis-tick text {
+    @apply fill-muted-foreground;
+    font-size: 11px;
+  }
+  .chart-quiet .recharts-cartesian-grid line {
+    stroke: var(--border);
+  }
+}

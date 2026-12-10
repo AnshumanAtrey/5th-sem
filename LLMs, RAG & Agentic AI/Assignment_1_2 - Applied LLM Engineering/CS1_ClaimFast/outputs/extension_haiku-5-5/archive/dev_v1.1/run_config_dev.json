@@ -1,0 +1,38 @@
+{
+  "model": "claude-haiku-5-5",
+  "provider": "Anthropic Messages API",
+  "request_settings": {
+    "thinking": "disabled",
+    "api_version": "SDK default (anthropic 2.8.0)",
+    "temperature": "API default (sampling parameters rejected)",
+    "effort": "medium"
+  },
+  "max_tokens": {
+    "zero_shot": 300,
+    "few_shot_k3": 300,
+    "few_shot_k5": 300,
+    "few_shot_k8": 300,
+    "cot": 900,
+    "few_shot_cot_k5": 900
+  },
+  "prompt_version": "v1.1",
+  "prompt_sha256": {
+    "zero_shot": "49735a130b8a00e916ad83f94f9706be346867502fba514a097af94b089c9afa",
+    "few_shot_k3": "b588da8a8e403e14d9ae1fdabb6c2a6b3d97aacc8fa95fc26803445460517441",
+    "few_shot_k5": "780c8d9454f0e5c8b9d011f7a34e0c7a4cdfe60baf90da17314020dbec0854e3",
+    "few_shot_k8": "00c9c26b0fdc3b82d550f75cb9a71c0f0e801820b44cebc6f8628b3a0be2d3c2",
+    "cot": "bc6e926fb43ba8316f06ef6bade3e0c39ca40e22a4f1cafc1b0c274802e7eaba",
+    "few_shot_cot_k5": "a6a4e210dc0470bc73700de4a3340b1d98a16d395fe83aabce74a8de2e523ca5"
+  },
+  "data_sha256": {
+    "dev": "f48f7a568634cdddf59cff79fbe1894cbce25a1b4d5fde2e8ff3aa72a9fbfe00",
+    "test": "260402734edfb17af9c0be7f23a4ae8085e0ecbd66599cd5c382158af4f1bb81"
+  },
+  "runs": 1,
+  "split": "dev",
+  "price_usd_per_1m": {
+    "input": 0.1,
+    "output": 0.5
+  },
+  "written_at": "2026-11-13T22:14:02+00:00"
+}

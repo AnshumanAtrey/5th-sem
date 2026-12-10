@@ -1,0 +1,18 @@
+# Core RAG & Embeddings
+sentence-transformers>=3.0.0
+numpy>=1.26.0
+pandas>=2.2.0
+scikit-learn>=1.5.0
+
+# Visualization
+matplotlib>=3.9.0
+
+# Interactive Viva Web Demo
+fastapi>=0.104.0
+uvicorn>=0.24.0
+pydantic>=2.7.0
+python-dotenv>=1.0.0
+
+# Optional: Live LLM-judged official RAGAS evaluation
+# ragas>=0.2.0
+# langchain-openai>=0.2.0

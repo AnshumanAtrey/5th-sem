@@ -1,0 +1,40 @@
+2026-11-04 04:56:44 INFO    run start | collection=policylens_v1_fixed strategy=fixed | 35 files in /Users/atrey/Desktop/class/5th-sem/LLMs, RAG & Agentic AI/Assignment_1_2 - Applied LLM Engineering/CS2_PolicyLens/data/pdfs | 35 manifest rows | 877 chunks already indexed
+2026-11-04 04:56:44 INFO    [1/35] bajaj_housing_fpc_2026: unchanged (sha256 da6cede3ed..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [2/35] cbdt_circular_22_2017: unchanged (sha256 769c80bace..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [3/35] dpdp_act_2023: unchanged (sha256 4deb23981d..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [4/35] dpdp_rules_2025: unchanged (sha256 eabc7d05e0..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [5/35] fiu_pmla_obligations_brochure: unchanged (sha256 df1fd14dee..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [6/35] itd_say_no_to_cash: unchanged (sha256 37eafd95d5..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [7/35] muthoot_auction_policy_2026: unchanged (sha256 8098c96cd1..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [8/35] muthoot_interest_rate_policy_2025: unchanged (sha256 7da3bce107..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [9/35] muthoot_loan_policy_2026: unchanged (sha256 bcfd40a8cd..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [10/35] pml_amendment_2005_12: unchanged (sha256 6e4ee4072e..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [11/35] pml_amendment_2007_05: unchanged (sha256 0816851b32..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [12/35] pml_amendment_2010_02: unchanged (sha256 b3c925baaf..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [13/35] pml_amendment_2010_06: unchanged (sha256 2fd330383b..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [14/35] pml_amendment_2010_12: unchanged (sha256 c24d27567e..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [15/35] pml_amendment_2015_09: unchanged (sha256 deffe88b59..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [16/35] pml_rules_2005_consolidated: unchanged (sha256 3e26fe36c7..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [17/35] pml_rules_2005_gazette: unchanged (sha256 472905bfae..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [18/35] rbi_bulletin_nbfc_review_2026: unchanged (sha256 7dd94d4256..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [19/35] rbi_cash_disbursal_2017: unchanged (sha256 2198fa9c03..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [20/35] rbi_gold_silver_lending_2025: unchanged (sha256 6157054a1a..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [21/35] rbi_md_kyc_2016: unchanged (sha256 7ee5c336f2..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [22/35] rbi_nbfc_capital_adequacy_2025: unchanged (sha256 2083b2cccd..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [23/35] rbi_nbfc_credit_facilities_2025: unchanged (sha256 0b5f49f8de..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [24/35] rbi_nbfc_credit_risk_transfer_2025: unchanged (sha256 68bbf3be40..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [25/35] rbi_nbfc_cyber_tech_2026: unchanged (sha256 5b2432e53e..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [26/35] rbi_nbfc_fraud_risk_2026: unchanged (sha256 c1a3f72fe9..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [27/35] rbi_nbfc_internal_ombudsman_2026: unchanged (sha256 a1d04be9b1..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [28/35] rbi_nbfc_iracp_2025: unchanged (sha256 3da2e4b7a1..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [29/35] rbi_nbfc_kyc_2025: unchanged (sha256 c7c2dbdaa1..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [30/35] rbi_nbfc_microfinance_2025: unchanged (sha256 9af415e391..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [31/35] rbi_nbfc_outsourcing_2025: unchanged (sha256 6e2d95d37c..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [32/35] rbi_nbfc_rbc_2025: unchanged (sha256 783413a9bb..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [33/35] rbi_nbfc_sbr_2025: unchanged (sha256 19726084fc..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [34/35] shriram_interest_rate_policy_2026: unchanged (sha256 6af029defb..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    [35/35] shriram_loan_recovery_policy_2026: unchanged (sha256 5b7d9d54c8..., pipeline 1.2), skipped
+2026-11-04 04:56:44 INFO    version: rbi_nbfc_credit_facilities_2025 supersedes rbi_gold_silver_lending_2025 -> old chunks marked is_current=false
+2026-11-04 04:56:44 INFO    version: rbi_nbfc_kyc_2025 supersedes rbi_md_kyc_2016 -> old chunks marked is_current=false
+2026-11-04 04:56:44 INFO    run summary | {"new": 0, "replaced": 0, "skipped_unchanged": 35, "failed": 0, "not_in_manifest": 0, "pages": 0, "ocr_pages": 0, "low_conf_ocr_pages": 0, "chunks_added": 0, "chunks_deleted": 0, "parse_s": 0.0, "embed_s": 0.0, "collection": "policylens_v1_fixed", "strategy": "fixed", "files": 35, "chunks_before": 877, "chunks_after": 877, "duplicate_chunks": 0, "seconds": 0.3, "embed_tokens": 0, "peak_rss_mb": 291, "seconds_per_100_pages": null}
+2026-11-04 04:56:44 INFO    collection policylens_v1_fixed: 877 -> 877 chunks (+0) | duplicates: 0 | failed files: 0 | 0s

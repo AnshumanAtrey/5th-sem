@@ -1,0 +1,8 @@
+prompt,field,exact_match,precision,recall,f1,hallucination
+zero_shot,policy_number,1.0,1.0,1.0,1.0,0.0
+zero_shot,incident_date,0.9667,1.0,0.9524,0.9756,0.0
+zero_shot,location,1.0,1.0,1.0,1.0,0.0
+zero_shot,vehicle_reg_no,1.0,1.0,1.0,1.0,0.0
+zero_shot,estimated_amount_inr,1.0,1.0,1.0,1.0,0.0
+zero_shot,injury_reported,1.0,1.0,1.0,1.0,0.0
+zero_shot,police_report_filed,1.0,1.0,1.0,1.0,0.0

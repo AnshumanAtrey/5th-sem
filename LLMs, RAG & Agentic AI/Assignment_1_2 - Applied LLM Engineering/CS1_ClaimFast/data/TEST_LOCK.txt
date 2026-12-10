@@ -1,0 +1,5 @@
+test.jsonl frozen before any prompt was written or run.
+locked_at: 2026-11-04 03:01 IST
+sha256: 260402734edfb17af9c0be7f23a4ae8085e0ecbd66599cd5c382158af4f1bb81
+dev.jsonl sha256 at lock time: f48f7a568634cdddf59cff79fbe1894cbce25a1b4d5fde2e8ff3aa72a9fbfe00
+check: shasum -a 256 test.jsonl  (must match the line above)

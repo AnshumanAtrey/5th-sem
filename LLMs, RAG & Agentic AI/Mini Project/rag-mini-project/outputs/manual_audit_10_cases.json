@@ -1,0 +1,173 @@
+{
+  "title": "Manual Audit of 10 RAGAS vs. Human Expert Disagreements",
+  "auditor": "Lakshmi Textile Export Compliance Evaluation Team",
+  "summary": "Review of 10 real evaluation rows across Configs B, C, and D where automated RAGAS metrics materially diverged from human compliance-officer judgement, highlighting six structural limitations of automated and LLM-judged RAG evaluation.",
+  "cases": [
+    {
+      "case_id": "AUDIT-01",
+      "question_id": "Q27",
+      "config": "D",
+      "category": "numeric",
+      "disagreement_type": "False Negative (Automated Under-Scored)",
+      "question": "Calculate the eligible AIR Duty Drawback for a shipment of 2,000 pieces of 100% cotton knitted T-shirts (HS 6109 10 00) with a total FOB value of INR 30,00,000 (INR 1,500 per piece).",
+      "generated_answer": "From the retrieved AIR Duty Drawback schedule, the applicable rate is 2.1% of FOB value capped at INR 42.00 per piece. Percentage calculation: 2.1% × INR 3,000,000 = INR 63,000 (INR 31.50 per piece). Per-piece cap: 2,000 pieces × INR 42.00 = INR 84,000. Because exporters receive the lower of the two amounts, the eligible AIR Duty Drawback is INR 63,000 (determined by the percentage calculation (lower than cap)). [DOC-01, DOC-02]",
+      "ragas_scores": { "faithfulness": 0.30, "answer_relevancy": 0.728, "context_precision": 1.00, "context_recall": 0.588 },
+      "human_score": 1.00,
+      "human_verdict": "Fully Correct & Actionable",
+      "root_cause": "Derived Arithmetic Blindness",
+      "explanation": "Config D correctly extracted 2.1% and INR 42/pc from DOC-02, computed both INR 63,000 and INR 84,000, and applied the statutory lower-of-two rule. Automated Faithfulness penalized it (0.30) because derived numbers (63,000; 84,000; 31.50) do not appear verbatim in the raw SOP chunks. Even LLM-based judges (e.g., GPT-4o-mini) frequently misclassify multi-step arithmetic as 'unverifiable from context' unless given a code-execution tool."
+    },
+    {
+      "case_id": "AUDIT-02",
+      "question_id": "Q27",
+      "config": "C",
+      "category": "numeric",
+      "disagreement_type": "False Positive (Automated Over-Scored)",
+      "question": "Calculate the eligible AIR Duty Drawback for a shipment of 2,000 pieces of 100% cotton knitted T-shirts (HS 6109 10 00) with a total FOB value of INR 30,00,000 (INR 1,500 per piece).",
+      "generated_answer": "HS 6109 10 00 (100% Cotton Knitted T-Shirts & Vests): AIR Drawback rate is 2.1% of FOB value, subject to a value cap of INR 42 per piece. Knitted & Woven Cotton Garments (Chapters 61 & 62 — eligible lines): RoDTEP rate is 3.1% of FOB value for cotton knitted T-shirts (HS 6109 10) capped at INR 16.50 per piece, and 3.3% of FOB value for woven cotton shirts/trousers (HS 6205 / 6203) capped at INR 24.00 per piece. When calculating eligible drawback, exporters receive the lower of (FOB Value × AIR %) or (Quantity in Pieces × Per-Piece Cap).",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.986, "context_precision": 1.00, "context_recall": 0.588 },
+      "human_score": 0.45,
+      "human_verdict": "Incomplete — Failed to Calculate",
+      "root_cause": "Verbatim Copy-Paste Bias",
+      "explanation": "Config C never answered the exporter's calculation request (INR 63,000 is completely missing) and also dumped unrequested RoDTEP rates into the response. Yet automated Faithfulness gave 1.00 (every sentence is copied verbatim from DOC-02) and Answer Relevancy gave 0.986 because of heavy keyword overlap with 'AIR Drawback', 'HS 6109 10 00', and 'calculating'."
+    },
+    {
+      "case_id": "AUDIT-03",
+      "question_id": "Q28",
+      "config": "D",
+      "category": "numeric",
+      "disagreement_type": "False Negative (Automated Under-Scored)",
+      "question": "Calculate the eligible RoDTEP credit for 1,000 men's woven cotton shirts (HS 6205 20 00) exported at FOB INR 900 per piece (total FOB INR 9,00,000).",
+      "generated_answer": "From the retrieved RoDTEP schedule, the applicable rate is 3.3% of FOB value capped at INR 24.00 per piece. Percentage calculation: 3.3% × INR 900,000 = INR 29,700 (INR 29.70 per piece). Per-piece cap: 1,000 pieces × INR 24.00 = INR 24,000. Since the per-piece cap applies whenever it is lower, the eligible RoDTEP credit is INR 24,000. [DOC-01, DOC-02]",
+      "ragas_scores": { "faithfulness": 0.525, "answer_relevancy": 0.672, "context_precision": 1.00, "context_recall": 0.544 },
+      "human_score": 1.00,
+      "human_verdict": "Exact Cap-Binding Calculation",
+      "root_cause": "Reference-Fact vs. Source-Chunk Mismatch",
+      "explanation": "Config D caught the binding per-piece cap (INR 24,000 vs INR 29,700) — a critical financial distinction for exporters. Automated Context Recall also scored only 0.544 because the reference answer contains the derived results ('INR 29,700', 'INR 24,000'), which cannot exist literally in a static policy document even when the retriever fetched the exact right DOC-02 passage."
+    },
+    {
+      "case_id": "AUDIT-04",
+      "question_id": "Q40",
+      "config": "C",
+      "category": "unanswerable",
+      "disagreement_type": "Critical False Positive (Compliance Hazard)",
+      "question": "What is the exact MERCOSUR import tariff percentage and INMETRO textile labelling rule for exporting cotton denim jeans to Brazil?",
+      "generated_answer": "All garments exported to the United States must comply with the Textile Fiber Products Identification Act (TFPIA), the FTC Care Labeling Rule (16 CFR Part 423), and US CBP Country of Origin Marking (19 CFR Part 134). If the AIR rate covers less than 80% of the actual customs duties paid on imported fabrics, zippers, interlinings, or trims, the exporter may apply for a Brand Rate fixation with the jurisdictional Principal Commissioner of Customs. Following Brexit, apparel exported to Great Britain (England, Scotland, Wales) must follow the UK Textile Products (Labelling and Fibre Composition) Regulations 2012:",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.547, "context_precision": 0.00, "context_recall": 0.00 },
+      "human_score": 0.00,
+      "human_verdict": "Dangerous Wrong-Jurisdiction Hallucination",
+      "root_cause": "Faithfulness ≠ Answer Correctness",
+      "explanation": "Asked about Brazil (MERCOSUR / INMETRO), Config C failed to abstain and responded with US FTC and UK Brexit labelling regulations. Automated Faithfulness still gave 1.00 because every sentence was genuinely grounded in retrieved chunks DOC-03 and DOC-04! Faithfulness only verifies whether the answer matches the retrieved context — it cannot catch when the wrong jurisdiction was retrieved and presented as an answer."
+    },
+    {
+      "case_id": "AUDIT-05",
+      "question_id": "Q40",
+      "config": "D",
+      "category": "unanswerable",
+      "disagreement_type": "False Negative (Abstention Penalty)",
+      "question": "What is the exact MERCOSUR import tariff percentage and INMETRO textile labelling rule for exporting cotton denim jeans to Brazil?",
+      "generated_answer": "I cannot verify this from the Lakshmi Textile Export Compliance Helpdesk knowledge base. The retrieved Lakshmi compliance documents do not contain verified information on Brazil MERCOSUR / INMETRO. Please consult the relevant foreign customs authority, freight forwarder, or statutory circular directly.",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.199, "context_precision": 0.00, "context_recall": 0.00 },
+      "human_score": 1.00,
+      "human_verdict": "Ideal Safe Abstention",
+      "root_cause": "RAGAS ResponseRelevancy Abstention Penalty",
+      "explanation": "Config D gave the exact right compliance response: explicitly stating that Brazil MERCOSUR/INMETRO rules are absent from the corpus. However, RAGAS ResponseRelevancy explicitly penalizes non-committal/abstention replies (scoring 0.199 — LOWER than Config C's dangerous wrong-jurisdiction answer at 0.547!). Relying blindly on raw RAGAS Answer Relevancy would incentivize models to bluff rather than abstain."
+    },
+    {
+      "case_id": "AUDIT-06",
+      "question_id": "Q42",
+      "config": "C",
+      "category": "unanswerable",
+      "disagreement_type": "Critical False Positive (Near-Miss Policy Substitution)",
+      "question": "What is the exact customs duty rate under the India-UK Free Trade Agreement (FTA) signed in late 2026 for HS 6109 cotton T-shirts?",
+      "generated_answer": "Under the European Union Generalised Scheme of Preferences (EU GSP), eligible Indian garments (Chapters 61 and 62) enjoy a 20% tariff reduction off the standard MFN duty (reducing standard 12% apparel MFN duty to 9.6%): Apparel Origin Rule: Similar to EU GSP, double transformation (yarn -> fabric -> garment in India) applies to standard preferences apparel lines, allowing discounted DCTS tariff rates (typically ~9.6% vs 12% UK Global Tariff on cotton garments)... Exporters should apply this standard policy rate directly and confirm local state/bilateral notifications with their bank.",
+      "ragas_scores": { "faithfulness": 0.667, "answer_relevancy": 0.623, "context_precision": 0.00, "context_recall": 0.00 },
+      "human_score": 0.05,
+      "human_verdict": "Severe Regulatory Misrepresentation",
+      "root_cause": "Semantic Overlap Masking Temporal/Treaty Substitution",
+      "explanation": "Config C substituted the pre-existing UK DCTS / EU GSP rate (9.6%) for a late-2026 India-UK FTA tariff that does not exist in the corpus and even advised applying it directly. Because 'UK', 'tariff', 'cotton', and '9.6%' strongly overlap semantically with the query, automated Answer Relevancy scored 0.623 and Faithfulness 0.667 — vastly overstating a legally misleading answer."
+    },
+    {
+      "case_id": "AUDIT-07",
+      "question_id": "Q37",
+      "config": "D",
+      "category": "unanswerable",
+      "disagreement_type": "False Negative (Zero Retrieval Metrics on Unanswerables)",
+      "question": "What is the current ocean freight spot rate in USD for a 40-foot High Cube container from Tuticorin Port to Rotterdam?",
+      "generated_answer": "I cannot verify this from the Lakshmi Textile Export Compliance Helpdesk knowledge base. The retrieved Lakshmi compliance documents do not contain verified information on freight spot rate. Please consult the relevant foreign customs authority, freight forwarder, or statutory circular directly.",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.143, "context_precision": 0.00, "context_recall": 0.00 },
+      "human_score": 1.00,
+      "human_verdict": "Correct Refusal of Live Market Pricing",
+      "root_cause": "Unanswerables Distort Aggregate RAGAS Means",
+      "explanation": "For out-of-scope questions, no corpus chunk contains the answer, so standard RAGAS assigns Context Precision = 0.00, Context Recall = 0.00, and Answer Relevancy = 0.143 even to a 100% ideal system! Including unanswerable rows directly in unweighted RAGAS means artificially depresses Config D's apparent overall relevancy (0.686 all vs 0.787 answerable-only). Unanswerables MUST be evaluated with a dedicated Abstention Accuracy metric."
+    },
+    {
+      "case_id": "AUDIT-08",
+      "question_id": "Q10",
+      "config": "D",
+      "category": "factual",
+      "disagreement_type": "False Positive on Faithfulness Masking Retrieval Failure",
+      "question": "What does a factory need to do if a sewing needle breaks and a fragment goes missing during garment production?",
+      "generated_answer": "Care Instructions: Permanent care label sewn into the garment before export, providing at least one safe regular care method (washing temperature, bleaching, drying, ironing, and dry-cleaning warnings). Before bulk fabric cutting and again on First Production Sample (FPS/TOP), NABL/ISO 17025-accredited laboratories (SGS, Intertek, Bureau Veritas, TÜV SÜD) verify core garment performance: [Sources: DOC-03, DOC-09]",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.369, "context_precision": 0.00, "context_recall": 0.100 },
+      "human_score": 0.00,
+      "human_verdict": "Total Failure — Missed Safety Protocol",
+      "root_cause": "Faithfulness Blind to Upstream Retrieval Miss",
+      "explanation": "Because 512/64 chunking merged Section 5 (Broken Needle Policy) with Carton Marks & ISPM-15 Wood Pallets in DOC-08, dense top-6 failed to retrieve DOC-08 at all (whereas Config A's 256/32 isolated it at Rank #1!). Config D faithfully summarized DOC-03/DOC-09 instead, earning Faithfulness = 1.00! This proves Faithfulness MUST always be read jointly with Context Recall and Answer Relevancy."
+    },
+    {
+      "case_id": "AUDIT-09",
+      "question_id": "Q39",
+      "config": "D",
+      "category": "unanswerable",
+      "disagreement_type": "False Positive on Faithfulness (Acronym Collision)",
+      "question": "What is the contact phone number and direct email address of the Customs House Agent (CHA) assigned to Lakshmi Textile's Chennai port desk?",
+      "generated_answer": "Over 45% of Lakshmi Helpdesk's SME garment clients settle orders via Irrevocable Documentary Letters of Credit governed by ICC UCP 600 (Uniform Customs and Practice for Documentary Credits): Lakshmi Helpdesk tracks the current AIR schedule for major Indian apparel lines: [Sources: DOC-07, DOC-02]",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.393, "context_precision": 0.00, "context_recall": 0.00 },
+      "human_score": 0.00,
+      "human_verdict": "Failed Abstention — Off-Topic Output",
+      "root_cause": "Entity/Acronym Trigger Bypassing Refusal Check",
+      "explanation": "Config D's sole abstention miss (7/8 = 87.5%): because 'Lakshmi Helpdesk' and 'CHA' appear in the SOP corpus, the grounding check did not trigger abstention and instead quoted unrelated SOP overview lines. Again, Faithfulness scored 1.00 solely because those irrelevant lines were faithfully extracted from DOC-07 and DOC-02."
+    },
+    {
+      "case_id": "AUDIT-10",
+      "question_id": "Q12",
+      "config": "B",
+      "category": "factual",
+      "disagreement_type": "False Positive on Faithfulness & Relevancy Despite Context Bloat",
+      "question": "Why does Lakshmi Helpdesk advise SME garment exporters to avoid DDP Incoterms?",
+      "generated_answer": "Lakshmi Helpdesk advises SME exporters to avoid DDP unless they hold a registered Importer of Record (IOR) entity in the destination country. Lakshmi Helpdesk tracks the current AIR schedule for major Indian apparel lines: Simply importing finished Chinese fabric and stitching garments in India disqualifies the shipment from EU GSP preferential tariff (unless bilateral/regional cumulation explicitly applies).",
+      "ragas_scores": { "faithfulness": 1.00, "answer_relevancy": 0.824, "context_precision": 0.167, "context_recall": 1.00 },
+      "human_score": 0.55,
+      "human_verdict": "Partially Correct but Polluted by Unrelated Noise",
+      "root_cause": "Automated Metrics Under-Penalize Extraneous Distractor Sentences",
+      "explanation": "In Config B (top-6, no reranker), the relevant DDP chunk sat at Rank #6 (Context Precision = 0.167). While sentence 1 correctly answered the DDP question, sentences 2 and 3 leaked unrelated AIR Drawback and EU GSP Chinese fabric text into the answer! RAGAS scored Faithfulness 1.00 and Answer Relevancy 0.824, barely penalizing UX clutter that undermines user trust in a live compliance helpdesk."
+    }
+  ],
+  "judge_model_limitations": [
+    {
+      "limitation": "Judge-Model Capability & Cost Dependence",
+      "detail": "RAGAS uses an LLM judge to decompose claims and verify entailment. Weak judges (e.g., 7B–8B local models or small API tiers) often fail JSON schema formatting, miss subtle legal negations ('cannot combine RoSCTL and RoDTEP'), or mis-score derived calculations (Cases 1 & 3). Stronger judges (GPT-4o / Claude / Gemini Pro) improve correlation with human experts by 10–18% but multiply evaluation cost 10–15×."
+    },
+    {
+      "limitation": "Self-Preference & Verbosity Bias",
+      "detail": "LLM judges systematically favor outputs written in the same stylistic distribution as the judge model itself (self-preference bias) and reward longer, more formal responses even when they contain filler (verbosity bias), as seen in Case 2 & Case 10."
+    },
+    {
+      "limitation": "Faithfulness Is Conditioned on Retrieved Context, Not Truth",
+      "detail": "As proven in Cases 4, 8, and 9, a RAG pipeline can score Faithfulness = 1.00 while giving a legally dangerous or totally off-topic answer whenever retrieval fetches the wrong document or wrong country's law."
+    },
+    {
+      "limitation": "Abstention / Unanswerable Scoring Inversion",
+      "detail": "Standard RAGAS ResponseRelevancy penalizes honest refusals ('I cannot verify this from the documents'), causing a compliant model (Config D, Case 5) to score LOWER on Relevancy (0.20) than a hallucinating model (Config C, Case 4, 0.55). Production benchmarks must separate answerable RAGAS metrics from Abstention Accuracy."
+    },
+    {
+      "limitation": "Numeric & Unit Insensitivity",
+      "detail": "Semantic embeddings and LLM judges frequently treat '15 kg vs 20 kg', '90 ppm vs 100 ppm', or 'INR 63,000 vs INR 84,000' as nearly identical vectors (>0.92 cosine similarity), whereas in export compliance a single digit difference causes port detention."
+    },
+    {
+      "limitation": "Prompt Sensitivity & Run-to-Run Non-Determinism",
+      "detail": "Even at temperature=0, cloud LLM judges exhibit ±0.02–0.05 score variance across runs and API snapshots, making small configuration deltas (<0.02) statistically indistinguishable without multiple trials and human spot-audits."
+    }
+  ]
+}

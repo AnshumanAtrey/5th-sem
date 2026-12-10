@@ -1,0 +1,118 @@
+id,text,label,source,fraud_type
+new-0000,Ur SIM will be blocked in 2hrs due to suspicious activity.SMS OTP 7711 to 9123456789 to stop blocking,phishing,scamshield_in_2026,OTP Phishing
+new-0001,Your electricity bill is due. Pay Rs 1450 immediately to avoid disconnection tonight: upi-billpay.live,phishing,scamshield_in_2026,UPI Request Scam
+new-0002,"Congratulations! You have won Rs 25,00,000 in KBC Lucky Draw 2026. Claim now: kbc-lottery-claim.com",phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0003,"A/c debited Rs49,990 at AMAZON.Not done by u? SMS OTP 552189 to 9988112233 to block txn immediately",phishing,scamshield_in_2026,OTP Phishing
+new-0004,Payment request Rs2000 recd frm unknown.Approve at gpay-approve-link.in to receive amt in your A/c,phishing,scamshield_in_2026,UPI Request Scam
+new-0005,URGENT: Your HDFC A/c No XXXX2210 will be deactivated in 2hrs.KYC Pending.Click hdfcbank-ekyc.in to avoid block.,phishing,scamshield_in_2026,KYC Scam
+new-0006,ALERT! Suspicious login frm new device.Share OTP sent to ur no to verify & secure A/c immly,phishing,scamshield_in_2026,OTP Phishing
+new-0007,Aapka demat account SEBI registered advisor ke through 3x return de raha hai. Minimum investment Rs 10000 abhi karein,phishing,scamshield_in_2026,Investment Scam
+new-0008,"WINNER!Ur sim card won Rs15,00,000 in Airtel 25th Anniv Draw.Call +918800XXXXXX to claim,Processing fee Rs500 applicable",phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0009,Aapka OTP 778215 hai jo abhi expire ho raha hai. Customer care ko turant batayein verification ke liye: 9876543210,phishing,scamshield_in_2026,OTP Phishing
+new-0010,"Electricity Bill Pending Rs1,420.Connection will be cut tonight 9:30pm.Pay immediately upi-quickpay.org/pay",phishing,scamshield_in_2026,UPI Request Scam
+new-0011,Your electricity connection will be disconnected tonight at 9:30pm due to unpaid bill. Pay now: 8800998877,phishing,scamshield_in_2026,UPI Request Scam
+new-0012,"Aapko pre-approved personal loan Rs 5,00,000 mil sakta hai 0% interest par. Apply now: quickloan-india.net",phishing,scamshield_in_2026,Loan Scam
+new-0013,Aapki car insurance expire ho gayi hai. Renew karein 50% discount ke saath abhi: insure-renew-now.in,phishing,scamshield_in_2026,Insurance Scam
+new-0014,Aapka UPI ID se Rs 2000 payment request bheja gaya hai. Approve karein: gpay-request.app/approve,phishing,scamshield_in_2026,UPI Request Scam
+new-0015,"Court Warrant Issued against you Sec 420.Pay settlement Rs24,500 today to avoid arrest courtfee-pay.in",phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0016,"Invest Rs 5000 in our crypto trading bot, guaranteed daily profit 10%. Join Telegram group: t.me/cryptoindia2026",phishing,scamshield_in_2026,Investment Scam
+new-0017,RBI Notice:Bank A/c frozen due to incomplete KYC as per new RBI guideline.Update PAN/Aadhaar at rbi-kyc-update.org within 24hrs,phishing,scamshield_in_2026,KYC Scam
+new-0018,"Congrats!Ur no won Rs25,00,000 in SBI Anniversary Lucky Draw.Claim at sbi-luckydraw-claim.in,Share bank details to receive prize",phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0019,"Dear Customer, your SBI KYC will expire today. Update immediately to avoid account block: bit.ly/sbi-kyc23",phishing,scamshield_in_2026,KYC Scam
+new-0020,CYBER CRIME CELL: Your Aadhaar linked to illegal parcel seized at Mumbai Customs.Call 9876512340 immediately to avoid digital arrest,phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0021,Vodafone Postpaid Bill Overdue Rs899.Pay now via vi-billdesk.in to avoid service interruption today,phishing,scamshield_in_2026,UPI Request Scam
+new-0022,"Selected for Flipkart Part Time Job Rs18000/month.Pay Rs500 verification charge to confirm joining,Call 8800223344",phishing,scamshield_in_2026,Job Scam
+new-0023,"LIC Policy No.0007421 premium overdue Rs9800.Pay today to avoid policy lapse licindia-pay.co,Call 9911002233",phishing,scamshield_in_2026,Insurance Scam
+new-0024,"This is to inform you, an FIR has been filed against your Aadhaar number in money laundering case. Contact cyber cell immediately: 9988776655",phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0025,Jio Recharge Lucky Winner! Aap jeet chuke hain 10000 cashback. Apna UPI PIN enter karein yahan: jio-reward.xyz,phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0026,"Congratulations, aapka loan application approved! Processing fee Rs 999 pay karein activation ke liye: payloanfee.in",phishing,scamshield_in_2026,Loan Scam
+new-0027,Court Notice: Warrant issued against you for tax evasion. Pay settlement fee Rs 25000 today to avoid arrest: courtfeeonline.in,phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0028,Work From Home!Earn Rs2500/day by reviewing products online.No experience needed.Sms JOB to 65656 Reg fee Rs199 only,phishing,scamshield_in_2026,Job Scam
+new-0029,"Loan Approved Rs2Lakh!Pay processing fee Rs1500 to activate disbursement,UPI:loanfee123@oksbi",phishing,scamshield_in_2026,Loan Scam
+new-0030,"Hi, maine galti se aapko Rs 5000 bhej diya UPI se. Please refund kar dijiye is number par: 9123456780@paytm",phishing,scamshield_in_2026,UPI Request Scam
+new-0031,"Ur Health Insurance Claim Rs85,000 Approved!Share A/c & IFSC to process refund within 24hrs",phishing,scamshield_in_2026,Insurance Scam
+new-0032,FIR No.2026/4471 registered against ur mobile no in money laundering case.Contact Delhi Police Cyber Cell 9090112233 within 1hr,phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0033,"Sry galti se Rs5000 transfer ho gya apke UPI ID pe,plz refund kar do 9988774455@ybl,Thanks",phishing,scamshield_in_2026,UPI Request Scam
+new-0034,Instant loan up to 2 lakh bina documents ke. Sirf Aadhaar number bhejein WhatsApp pe: +91XXXXXXXXXX,phishing,scamshield_in_2026,Loan Scam
+new-0035,"Congratulations, your health insurance claim of Rs 85000 is approved. Share bank details to receive payment",phishing,scamshield_in_2026,Insurance Scam
+new-0036,Aapka HDFC Bank account 24 ghante mein block ho jayega. Turant KYC update karein: hdfc-verify.in/update,phishing,scamshield_in_2026,KYC Scam
+new-0037,Aapka parcel customs mein illegal items ke saath pakda gaya hai. Mumbai Police se baat karein turant: 8877665544,phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0038,Forex trading se daily Rs 8000 kamayein ghar baithe. Free demo: forexwin-india.net,phishing,scamshield_in_2026,Investment Scam
+new-0039,Selected for Amazon Work From Home job. Pay Rs 500 registration fee to confirm your seat: amazonjobs-apply.in,phishing,scamshield_in_2026,Job Scam
+new-0040,PAN Card link to Aadhaar pending. Last date today. Click to avoid Rs 10000 penalty: incometax-pan.co/link,phishing,scamshield_in_2026,KYC Scam
+new-0041,Your Airtel no will stop o/g & i/c calls today.Re-verify KYC at airtel-reverify.com or visit nearest store Sms STOP to cancel,phishing,scamshield_in_2026,KYC Scam
+new-0042,"Work from home job available, earn Rs 3000 daily by liking YouTube videos. Register: easyearn-jobs.com",phishing,scamshield_in_2026,Job Scam
+new-0043,Your LIC policy premium is overdue. Pay Rs 12000 now or policy will lapse permanently: lic-premium-pay.co,phishing,scamshield_in_2026,Insurance Scam
+new-0044,Crypto Trading Bot guarantees Rs5000 daily profit.Join free Telegram grp t.me/cryptoindiaprofit now,phishing,scamshield_in_2026,Investment Scam
+new-0045,Sir aapka Paytm KYC incomplete hai. Account suspend hone se pehle complete karein: paytm-kyc-update.com,phishing,scamshield_in_2026,KYC Scam
+new-0046,Your card has been used for Rs.15000 at Amazon. Not you? Reply with OTP to block immediately,phishing,scamshield_in_2026,OTP Phishing
+new-0047,Pre-Approved Personal Loan Rs5Lac @0% interest no docs required.Apply now sms LOAN to 56789 or call 9988001122,phishing,scamshield_in_2026,Loan Scam
+new-0048,Your Airtel SIM KYC document verification pending. Update Aadhaar within 2 hours: airtel-kyc.live/update,phishing,scamshield_in_2026,KYC Scam
+new-0049,Aapka mobile number Flipkart Anniversary Sale mein selected hua hai iPhone 15 jeetne ke liye. Claim karein: flipkart-win.in,phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0050,"Stock tip: Buy XYZ shares before 2pm, expert ne bataya 200% return milega kal tak. Join VIP group free",phishing,scamshield_in_2026,Investment Scam
+new-0051,"Paytm Wallet Suspended.Last date to complete KYC is today.Visit paytm-kyc-form.in,T&C apply",phishing,scamshield_in_2026,KYC Scam
+new-0052,"Mutual Fund SIP guaranteed 25% return monthly,No risk.Invest Rs10000 today call 9871234567 SEBI Regd Advisor",phishing,scamshield_in_2026,Investment Scam
+new-0053,"Your account will be debited Rs 49999. If this is not you, share OTP 6541 now to cancel transaction immediately",phishing,scamshield_in_2026,OTP Phishing
+new-0054,"Income Tax Refund of Rs 15,490 is approved for you. Click to receive: incometaxrefund-gov.com",phishing,scamshield_in_2026,KYC Scam
+new-0055,Your number has been selected for COVID relief fund Rs 50000 by Govt of India. Click to claim: covidrelief-india.org,phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0056,Mutual fund mein invest karke har mahine Rs 50000 kamayein bina risk ke. Call abhi: 7894561230,phishing,scamshield_in_2026,Investment Scam
+new-0057,RBI Alert: Suspicious login detected on your account. Confirm identity by sharing OTP sent to your number,phishing,scamshield_in_2026,OTP Phishing
+new-0058,"Dear Customer Your card ending 4471 used for Rs15,000 purchase.Reply with OTP recd to cancel txn now,Call 9090909090",phishing,scamshield_in_2026,OTP Phishing
+new-0059,Your Aadhaar has been used in a cybercrime case in Delhi. Reply YES to avoid digital arrest,phishing,scamshield_in_2026,Fake Police/Court Notice
+new-0060,"Dear Winner, your number has won $1,00,000 in Google Anniversary Lucky Draw. Send your bank details to claim",phishing,scamshield_in_2026,Lottery/Prize Scam
+new-0061,Dear Cust your A/c will be BLOCKED today as KYC not updated. Update now www.kyc-sbi-verify.in or call 9871102345,phishing,scamshield_in_2026,KYC Scam
+new-0062,"Congratulations! Aapko ₹10,00,000 ka lottery mila hai. Claim karne ke liye is number par call karein: 8899XXXXXX.",phishing,bolewara_hinglish_2026,
+new-0063,"Aunty ne birthday ke liye gift bheja hai, kal delivery aayegi.",legitimate,bolewara_hinglish_2026,
+new-0064,"Lucky draw winner! Your mobile number won ₹2 crore in Bharti Airtel sponsored draw. Send ₹1,500 processing fee to claim.",phishing,bolewara_hinglish_2026,
+new-0065,"OTP: 482913 is your SBI OTP. Never share with anyone. If you did not request this, your account may be compromised - reply YES to block.",phishing,bolewara_hinglish_2026,
+new-0066,International call bhejna hai aapko? Sasta recharge offer. SBI bank details verify karne ke liye bhi click karo link par.,phishing,bolewara_hinglish_2026,
+new-0067,"RBI ke taraf se aapke bank account me ₹1,00,000 credited hai. Scheme claim karne ke liye is form ko bhariye: rbi-scheme.in",phishing,bolewara_hinglish_2026,
+new-0068,"Job alert: Work from home, earn ₹50,000 per month. No experience needed. Registration fee ₹500 only - pay on this UPI ID: payme@upi.",phishing,bolewara_hinglish_2026,
+new-0069,"Amazon se ₹9,999 cashback pending hai! Claim karne ke liye this link par click karein: cashback-amazon.in",phishing,bolewara_hinglish_2026,
+new-0070,"Dear customer, your SBI account will be blocked today. Update your KYC immediately on sbi-update01.com to avoid closure.",phishing,bolewara_hinglish_2026,
+new-0071,"Aaj bahut thand hai, jacket pehen ke bahar jaana. Sardi ho jayegi.",legitimate,bolewara_hinglish_2026,
+new-0072,Ghar wale market se milk aur bread la rahe hain. Aur kuch chahiye toh batao.,legitimate,bolewara_hinglish_2026,
+new-0073,Mummy ka BP thik hai ab. Doctor ne rest advise kiya hai. Thanks for asking.,legitimate,bolewara_hinglish_2026,
+new-0074,"Your electricity bill payment failed. Verify your bank details to get refund of ₹2,000: energybill-refund.in",phishing,bolewara_hinglish_2026,
+new-0075,"Kartik ne engagement kar liya hai! Shaadi December me hai, sabko invite bheja hai.",legitimate,bolewara_hinglish_2026,
+new-0076,"Tax refund pending: ₹14,780. Income Tax department se link: incometax-refund2026.in - click to claim before deadline.",phishing,bolewara_hinglish_2026,
+new-0077,"Aapki LPG gas subsidy ₹2,500 bank account me nahi ja payi. Bank details update karne ke liye gasupdate.com par jayein.",phishing,bolewara_hinglish_2026,
+new-0078,"Paisa loan chahiye? Bina guarantor, bina documents, 10 minute me loan approval. Apply now on loanfastindia.com - low interest.",phishing,bolewara_hinglish_2026,
+new-0079,"We are planning a weekend trip to Lonavala. Contribution per person is ₹2,000. Let me know if you are in.",legitimate,bolewara_hinglish_2026,
+new-0080,Payment of ₹500 received from Rahul for dinner. UPI Reference No: 412398765123.,legitimate,bolewara_hinglish_2026,
+new-0081,Aapke pass free recharges hain! Data offer ke liye link kholo aur OTP share karo: freerecharge-data.in,phishing,bolewara_hinglish_2026,
+new-0082,Tumhari favourite movie aaj TV par aa rahi hai 9 baje. Miss mat karna.,legitimate,bolewara_hinglish_2026,
+new-0083,"Dear customer, ₹3,500 deducted from your account by mistake. Refund for this is pending - verify account on refund-helpdesk.com.",phishing,bolewara_hinglish_2026,
+new-0084,"Your account has been credited with ₹500. To activate the credited amount, click on this phishing link - urgent.",phishing,bolewara_hinglish_2026,
+new-0085,"Sir, humara company ke fund ke liye ₹5 lakh ka loan free me milega. Sirf documents aur registration ₹2,000.",phishing,bolewara_hinglish_2026,
+new-0086,"Dear customer, your HDFC debit card is blocked due to 3 failed PIN attempts. Unblock at hdfcsecure-unlock.com now.",phishing,bolewara_hinglish_2026,
+new-0087,Aapko e-commerce me 24k gold coin mila hai lottery me. Shipping charges ₹300 pay karein to receive your gold.,phishing,bolewara_hinglish_2026,
+new-0088,"Sir, your electricity bill ₹2,340 is pending. Pay now to avoid disconnection tomorrow. Payment link: billdisconnect.pay-now.in",phishing,bolewara_hinglish_2026,
+new-0089,Free medical camp me free medicines! Registration ke liye ₹100 processing fee pay karein is UPI par: camp@ybl.,phishing,bolewara_hinglish_2026,
+new-0090,"Aapki monthly electricity bill ₹1,230 ka payment successful hua hai. Thank you for paying on time.",legitimate,bolewara_hinglish_2026,
+new-0091,"Rohan ke saath cricket match plan ho gaya hai Sunday ko, tu aa ja.",legitimate,bolewara_hinglish_2026,
+new-0092,Pan card update karein warna aapki ITR reject ho jayegi. Government website par click: pancard-update-2026.in,phishing,bolewara_hinglish_2026,
+new-0093,Bill payment reminder: Your mobile recharge of ₹299 will expire tomorrow. Recharge anytime at your convenience.,legitimate,bolewara_hinglish_2026,
+new-0094,"Namaste! Aapka PAN card suspend kar diya gaya hai. TDS refund ₹28,000 claim karne ke liye turant link par jayein.",phishing,bolewara_hinglish_2026,
+new-0095,"Kabhi kabhi phone band rakhna bhi chahiye, tension kum hoti hai. Take care.",legitimate,bolewara_hinglish_2026,
+new-0096,"Your EMI of ₹8,400 for car loan has been auto-debited successfully.",legitimate,bolewara_hinglish_2026,
+new-0097,"URGENT: Your credit card has been used for ₹45,000 at Amazon. If not you, call us on toll free or your card will be charged.",phishing,bolewara_hinglish_2026,
+new-0098,"Bank notification: Salary ₹45,000 credited to your account on 01 Aug. Balance: ₹52,300.",legitimate,bolewara_hinglish_2026,
+new-0099,Congratulations on your exam results! Hum sab bahut khush hain. Party kal shak ka.,legitimate,bolewara_hinglish_2026,
+new-0100,Your Aadhaar update appointment is confirmed for 15 Aug at 10 AM at the nearest center.,legitimate,bolewara_hinglish_2026,
+new-0101,"Investment plan: 5% daily returns, guaranteed profit. Minimum ₹5,000. Start now at smartinvest-india.com - only 100 slots left.",phishing,bolewara_hinglish_2026,
+new-0102,"Kal se naya syllabus shuru hai, books le lena college se.",legitimate,bolewara_hinglish_2026,
+new-0103,New phone charger le lena mera wala kharab ho gaya. Budget ₹500 tak.,legitimate,bolewara_hinglish_2026,
+new-0104,"Apna new flat address bhej diya hai, parcel deliver hoga wahan par.",legitimate,bolewara_hinglish_2026,
+new-0105,"Cash prize ₹25,000 aapko mila hai. Claim karne ke liye ₹1,000 ke transaction ki details bhejein on this WhatsApp number.",phishing,bolewara_hinglish_2026,
+new-0106,"Train 8:30 par hai, platform 3. Jaldi aana warna miss kar doge.",legitimate,bolewara_hinglish_2026,
+new-0107,Aapka Aadhaar link mobile number 5 din me block ho raha hai. Turant https://aadhaar-kyc-verify.in par verify karein warna benefits band.,phishing,bolewara_hinglish_2026,
+new-0108,Kaise ho? Kal milte hain dinner pe. Hotel ke naam ki details bhejta hoon.,legitimate,bolewara_hinglish_2026,
+new-0109,"Bhai, mujhe kal interview hai, thoda sa practice karne me help kar sakte ho?",legitimate,bolewara_hinglish_2026,
+new-0110,"Didi ne khana banaya hai, aaj raat ghar pe khana hai. Bata dena aate ho ya nahi.",legitimate,bolewara_hinglish_2026,
+new-0111,SBI KYC expires in 24 hours. Update at https://sbi.co.in-update.xyz now or your account will be deactivated permanently.,phishing,bolewara_hinglish_2026,
+new-0112,"Sir, meeting aaj 3 baje shift ho gayi hai. Pehle se 2:30 par lunch plan karein.",legitimate,bolewara_hinglish_2026,
+new-0113,"Mummy ko hospital me admit karaya hai, emergency me paise chahiye. Please send ₹20,000 to this account number immediately - your son.",phishing,bolewara_hinglish_2026,
+new-0114,"Your son is in trouble with police. Send ₹50,000 immediately to release him. Don't call anyone. Account: HDFC 50200XXXX.",phishing,bolewara_hinglish_2026,
+new-0115,"Aaj office se jaldi nikla hoon, traffic kam hai. Ghar 6 baje pahunch jaaunga.",legitimate,bolewara_hinglish_2026,
+new-0116,"Maa ko checkup ke liye 3 din baad le jaana hai, appointment book kar di hai.",legitimate,bolewara_hinglish_2026,

@@ -1,0 +1,541 @@
+prompt,run,id,field,gold,pred,correct,json_ok,schema_ok,tags
+zero_shot,1,T01,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim hinglish
+zero_shot,1,T01,urgency,"""low""","""low""",1,1,1,non_claim hinglish
+zero_shot,1,T01,policy_number,"""MOT-6780012""","""MOT-6780012""",1,1,1,non_claim hinglish
+zero_shot,1,T01,incident_date,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T01,location,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T01,vehicle_reg_no,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T01,estimated_amount_inr,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T01,injury_reported,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T01,police_report_filed,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T02,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim missing_fields
+zero_shot,1,T02,urgency,"""low""","""low""",1,1,1,non_claim missing_fields
+zero_shot,1,T02,policy_number,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T02,incident_date,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T02,location,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T02,vehicle_reg_no,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T02,estimated_amount_inr,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T02,injury_reported,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T02,police_report_filed,null,null,1,1,1,non_claim missing_fields
+zero_shot,1,T03,claim_type,"""own_damage""","""own_damage""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,urgency,"""low""","""low""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,policy_number,"""MOT-2058816""","""MOT-2058816""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,incident_date,"""2026-10-16""","""2026-10-16""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,location,"""Nagpur ring road""","""Nagpur ring road""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,vehicle_reg_no,"""MH31FA2287""","""MH31FA2287""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,estimated_amount_inr,null,null,1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,injury_reported,false,false,1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T03,police_report_filed,null,null,1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T04,claim_type,"""theft""","""theft""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,urgency,"""low""","""low""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,policy_number,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,incident_date,"""2026-10-29""",null,0,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,location,"""Sector 62, Noida""","""parked outside my building in Sector 62, Noida""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,vehicle_reg_no,"""UP16DG5509""","""UP16DG5509""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,estimated_amount_inr,46000,46000,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,injury_reported,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T04,police_report_filed,true,true,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T05,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim
+zero_shot,1,T05,urgency,"""low""","""low""",1,1,1,non_claim
+zero_shot,1,T05,policy_number,null,null,1,1,1,non_claim
+zero_shot,1,T05,incident_date,null,null,1,1,1,non_claim
+zero_shot,1,T05,location,null,null,1,1,1,non_claim
+zero_shot,1,T05,vehicle_reg_no,"""MH02GT0099""","""MH02GT0099""",1,1,1,non_claim
+zero_shot,1,T05,estimated_amount_inr,null,null,1,1,1,non_claim
+zero_shot,1,T05,injury_reported,null,null,1,1,1,non_claim
+zero_shot,1,T05,police_report_filed,null,null,1,1,1,non_claim
+zero_shot,1,T06,claim_type,"""own_damage""","""own_damage""",1,1,1,hinglish flood relative_date
+zero_shot,1,T06,urgency,"""medium""","""medium""",1,1,1,hinglish flood relative_date
+zero_shot,1,T06,policy_number,"""MOT-7720018""","""MOT-7720018""",1,1,1,hinglish flood relative_date
+zero_shot,1,T06,incident_date,"""2026-10-04""","""2026-10-04""",1,1,1,hinglish flood relative_date
+zero_shot,1,T06,location,"""Sion""","""Sion, ghar ke bahar""",1,1,1,hinglish flood relative_date
+zero_shot,1,T06,vehicle_reg_no,"""MH01CX5412""","""MH01CX5412""",1,1,1,hinglish flood relative_date
+zero_shot,1,T06,estimated_amount_inr,null,null,1,1,1,hinglish flood relative_date
+zero_shot,1,T06,injury_reported,null,null,1,1,1,hinglish flood relative_date
+zero_shot,1,T06,police_report_filed,null,null,1,1,1,hinglish flood relative_date
+zero_shot,1,T07,claim_type,"""glass_only""","""glass_only""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,urgency,"""low""","""low""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,policy_number,"""MOT-1120934""","""MOT-1120934""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,incident_date,"""2026-10-18""","""2026-10-18""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,location,"""Satellite, Ahmedabad""","""Satellite area, Ahmedabad""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,vehicle_reg_no,"""GJ01HB4456""","""GJ01HB4456""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,estimated_amount_inr,null,null,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,injury_reported,null,null,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T07,police_report_filed,null,null,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T08,claim_type,"""total_loss""","""total_loss""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,urgency,"""medium""","""medium""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,policy_number,"""MOT-5531190""","""MOT-5531190""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,incident_date,"""2026-10-09""","""2026-10-09""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,location,"""Kalawad road, Rajkot""","""Rajkot, Kalawad road""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,vehicle_reg_no,"""GJ03KL8812""","""GJ03KL8812""",1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,estimated_amount_inr,null,null,1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,injury_reported,false,false,1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T08,police_report_filed,null,null,1,1,1,hinglish explicit_no_injury relative_date
+zero_shot,1,T09,claim_type,"""glass_only""","""glass_only""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,urgency,"""low""","""low""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,policy_number,"""MOT-7781120""","""MOT-7781120""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,incident_date,"""2026-10-24""","""2026-10-24""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,location,"""Phoenix Palladium mall parking""","""Phoenix Palladium mall parking""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,vehicle_reg_no,"""MH01KT3398""","""MH01KT3398""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,estimated_amount_inr,null,null,1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,injury_reported,null,null,1,1,1,ambiguous_theft_glass
+zero_shot,1,T09,police_report_filed,false,false,1,1,1,ambiguous_theft_glass
+zero_shot,1,T10,claim_type,"""own_damage""","""own_damage""",1,1,1,distractor_number
+zero_shot,1,T10,urgency,"""low""","""low""",1,1,1,distractor_number
+zero_shot,1,T10,policy_number,"""MOT-3002871""","""MOT-3002871""",1,1,1,distractor_number
+zero_shot,1,T10,incident_date,"""2026-10-24""","""2026-10-24""",1,1,1,distractor_number
+zero_shot,1,T10,location,"""Andheri station east""","""parked outside Andheri station east""",1,1,1,distractor_number
+zero_shot,1,T10,vehicle_reg_no,"""MH02DN6650""","""MH02DN6650""",1,1,1,distractor_number
+zero_shot,1,T10,estimated_amount_inr,15000,15000,1,1,1,distractor_number
+zero_shot,1,T10,injury_reported,null,null,1,1,1,distractor_number
+zero_shot,1,T10,police_report_filed,true,true,1,1,1,distractor_number
+zero_shot,1,T11,claim_type,"""total_loss""","""total_loss""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,urgency,"""medium""","""medium""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,policy_number,"""MOT-7724016""","""MOT-7724016""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,incident_date,"""2026-10-16""","""2026-10-16""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,location,"""Velachery""","""Velachery""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,vehicle_reg_no,"""TN22DM3390""","""TN22DM3390""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,estimated_amount_inr,null,null,1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,injury_reported,false,false,1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T11,police_report_filed,null,null,1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T12,claim_type,"""theft""","""theft""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,urgency,"""low""","""low""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,policy_number,null,null,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,incident_date,"""2026-10-19""","""2026-10-19""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,location,"""Kharghar sector 12""","""society ke andar, Kharghar sector 12""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,vehicle_reg_no,"""MH46AZ9902""","""MH46AZ9902""",1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,estimated_amount_inr,null,null,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,injury_reported,null,null,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T12,police_report_filed,false,false,1,1,1,hinglish ambiguous_theft_glass relative_date
+zero_shot,1,T13,claim_type,"""theft""","""theft""",1,1,1,hinglish relative_date
+zero_shot,1,T13,urgency,"""medium""","""medium""",1,1,1,hinglish relative_date
+zero_shot,1,T13,policy_number,"""MOT-7718824""","""MOT-7718824""",1,1,1,hinglish relative_date
+zero_shot,1,T13,incident_date,"""2026-10-13""","""2026-10-13""",1,1,1,hinglish relative_date
+zero_shot,1,T13,location,"""Gomti Nagar, Lucknow""","""ghar ke saamne, Gomti Nagar, Lucknow""",1,1,1,hinglish relative_date
+zero_shot,1,T13,vehicle_reg_no,"""UP32HM4471""","""UP32HM4471""",1,1,1,hinglish relative_date
+zero_shot,1,T13,estimated_amount_inr,null,null,1,1,1,hinglish relative_date
+zero_shot,1,T13,injury_reported,null,null,1,1,1,hinglish relative_date
+zero_shot,1,T13,police_report_filed,true,true,1,1,1,hinglish relative_date
+zero_shot,1,T14,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,urgency,"""medium""","""medium""",1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,policy_number,"""MOT-8811045""","""MOT-8811045""",1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,incident_date,"""2026-10-26""","""2026-10-26""",1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,location,"""Hinjewadi phase 1 circle""","""Hinjewadi phase 1 circle""",1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,vehicle_reg_no,"""MH14GH3392""","""MH14GH3392""",1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,estimated_amount_inr,19000,19000,1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,injury_reported,false,false,1,1,1,precedence explicit_no_injury
+zero_shot,1,T14,police_report_filed,null,null,1,1,1,precedence explicit_no_injury
+zero_shot,1,T15,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim
+zero_shot,1,T15,urgency,"""low""","""low""",1,1,1,non_claim
+zero_shot,1,T15,policy_number,null,null,1,1,1,non_claim
+zero_shot,1,T15,incident_date,null,null,1,1,1,non_claim
+zero_shot,1,T15,location,null,null,1,1,1,non_claim
+zero_shot,1,T15,vehicle_reg_no,"""MH12PQ7781""","""MH12PQ7781""",1,1,1,non_claim
+zero_shot,1,T15,estimated_amount_inr,null,null,1,1,1,non_claim
+zero_shot,1,T15,injury_reported,null,null,1,1,1,non_claim
+zero_shot,1,T15,police_report_filed,null,null,1,1,1,non_claim
+zero_shot,1,T16,claim_type,"""theft""","""theft""",1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,urgency,"""medium""","""medium""",1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,policy_number,null,null,1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,incident_date,"""2026-10-20""","""2026-10-20""",1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,location,"""college parking""","""college parking""",1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,vehicle_reg_no,null,null,1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,estimated_amount_inr,null,null,1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,injury_reported,null,null,1,1,1,typo missing_fields relative_date
+zero_shot,1,T16,police_report_filed,null,null,1,1,1,typo missing_fields relative_date
+zero_shot,1,T17,claim_type,"""own_damage""","""own_damage""",1,1,1,missing_fields typo
+zero_shot,1,T17,urgency,"""low""","""low""",1,1,1,missing_fields typo
+zero_shot,1,T17,policy_number,null,null,1,1,1,missing_fields typo
+zero_shot,1,T17,incident_date,null,null,1,1,1,missing_fields typo
+zero_shot,1,T17,location,"""parking""","""parking""",1,1,1,missing_fields typo
+zero_shot,1,T17,vehicle_reg_no,null,null,1,1,1,missing_fields typo
+zero_shot,1,T17,estimated_amount_inr,null,null,1,1,1,missing_fields typo
+zero_shot,1,T17,injury_reported,null,null,1,1,1,missing_fields typo
+zero_shot,1,T17,police_report_filed,null,null,1,1,1,missing_fields typo
+zero_shot,1,T18,claim_type,"""total_loss""","""total_loss""",1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,urgency,"""medium""","""medium""",1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,policy_number,"""MOT-1123345""","""MOT-1123345""",1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,incident_date,"""2026-10-20""","""2026-10-20""",1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,location,"""Matunga""","""Matunga""",1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,vehicle_reg_no,"""MH01AB9934""","""MH01AB9934""",1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,estimated_amount_inr,null,null,1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,injury_reported,false,false,1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T18,police_report_filed,null,null,1,1,1,weekday_date explicit_no_injury
+zero_shot,1,T19,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,urgency,"""high""","""high""",1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,policy_number,null,null,1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,incident_date,"""2026-10-17""","""2026-10-17""",1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,location,"""Lal Darwaja, Ahmedabad""","""Lal Darwaja ke paas, Ahmedabad""",1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,vehicle_reg_no,"""GJ01RT6620""","""GJ01RT6620""",1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,estimated_amount_inr,null,null,1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,injury_reported,true,true,1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T19,police_report_filed,false,false,1,1,1,hinglish injury_tp missing_fields relative_date
+zero_shot,1,T20,claim_type,"""theft""","""theft""",1,1,1,idv_trap
+zero_shot,1,T20,urgency,"""medium""","""medium""",1,1,1,idv_trap
+zero_shot,1,T20,policy_number,"""MOT-3349015""","""MOT-3349015""",1,1,1,idv_trap
+zero_shot,1,T20,incident_date,"""2026-10-11""","""2026-10-11""",1,1,1,idv_trap
+zero_shot,1,T20,location,"""Jaipur Junction railway station parking""","""parking of Jaipur Junction railway station""",1,1,1,idv_trap
+zero_shot,1,T20,vehicle_reg_no,"""RJ14CP6620""","""RJ14CP6620""",1,1,1,idv_trap
+zero_shot,1,T20,estimated_amount_inr,null,null,1,1,1,idv_trap
+zero_shot,1,T20,injury_reported,null,null,1,1,1,idv_trap
+zero_shot,1,T20,police_report_filed,true,true,1,1,1,idv_trap
+zero_shot,1,T21,claim_type,"""own_damage""","""own_damage""",1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,urgency,"""high""","""high""",1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,policy_number,"""MOT-9922804""","""MOT-9922804""",1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,incident_date,"""2026-10-25""","""2026-10-25""",1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,location,"""Hebbal flyover""","""near Hebbal flyover""",1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,vehicle_reg_no,"""KA04HX1290""","""KA04HX1290""",1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,estimated_amount_inr,6500,6500,1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,injury_reported,true,true,1,1,1,minor_injury_rule relative_date
+zero_shot,1,T21,police_report_filed,null,null,1,1,1,minor_injury_rule relative_date
+zero_shot,1,T22,claim_type,"""own_damage""","""own_damage""",1,1,1,garage location_trap
+zero_shot,1,T22,urgency,"""medium""","""medium""",1,1,1,garage location_trap
+zero_shot,1,T22,policy_number,"""MOT-6631209""","""MOT-6631209""",1,1,1,garage location_trap
+zero_shot,1,T22,incident_date,"""2026-10-19""","""2026-10-19""",1,1,1,garage location_trap
+zero_shot,1,T22,location,null,null,1,1,1,garage location_trap
+zero_shot,1,T22,vehicle_reg_no,"""MH12LP9087""","""MH12LP9087""",1,1,1,garage location_trap
+zero_shot,1,T22,estimated_amount_inr,62750,62750,1,1,1,garage location_trap
+zero_shot,1,T22,injury_reported,null,null,1,1,1,garage location_trap
+zero_shot,1,T22,police_report_filed,null,null,1,1,1,garage location_trap
+zero_shot,1,T23,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim hinglish
+zero_shot,1,T23,urgency,"""low""","""low""",1,1,1,non_claim hinglish
+zero_shot,1,T23,policy_number,"""MOT-3350981""","""MOT-3350981""",1,1,1,non_claim hinglish
+zero_shot,1,T23,incident_date,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T23,location,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T23,vehicle_reg_no,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T23,estimated_amount_inr,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T23,injury_reported,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T23,police_report_filed,null,null,1,1,1,non_claim hinglish
+zero_shot,1,T24,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,urgency,"""high""","""high""",1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,policy_number,"""MOT-4409986""","""MOT-4409986""",1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,incident_date,"""2026-10-28""","""2026-10-28""",1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,location,"""Chandni Chowk""","""Chandni Chowk""",1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,vehicle_reg_no,"""DL3CBV7765""","""DL3CBV7765""",1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,estimated_amount_inr,null,null,1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,injury_reported,true,true,1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T24,police_report_filed,true,true,1,1,1,multi_incident injury_tp relative_date
+zero_shot,1,T25,claim_type,"""theft""","""theft""",1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,urgency,"""medium""","""medium""",1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,policy_number,"""MOT-5520147""","""MOT-5520147""",1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,incident_date,"""2026-10-24""","""2026-10-24""",1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,location,"""Whitefield ITPL office parking""","""office parking at Whitefield ITPL""",1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,vehicle_reg_no,"""KA53MC2219""","""KA53MC2219""",1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,estimated_amount_inr,null,null,1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,injury_reported,null,null,1,1,1,forwarded_chain weekday_date
+zero_shot,1,T25,police_report_filed,true,true,1,1,1,forwarded_chain weekday_date
+zero_shot,1,T26,claim_type,"""theft""","""theft""",1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,urgency,"""medium""","""medium""",1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,policy_number,"""MOT-8890215""","""MOT-8890215""",1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,incident_date,"""2026-10-21""","""2026-10-21""",1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,location,"""Sadar Bazaar""","""Sadar Bazaar""",1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,vehicle_reg_no,"""DL5SCB7712""","""DL5SCB7712""",1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,estimated_amount_inr,null,null,1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,injury_reported,null,null,1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T26,police_report_filed,true,true,1,1,1,hinglish relative_date distractor_number
+zero_shot,1,T27,claim_type,"""theft""","""theft""",1,1,1,injury_theft relative_date
+zero_shot,1,T27,urgency,"""high""","""medium""",0,1,1,injury_theft relative_date
+zero_shot,1,T27,policy_number,"""MOT-2204418""","""MOT-2204418""",1,1,1,injury_theft relative_date
+zero_shot,1,T27,incident_date,"""2026-10-08""","""2026-10-08""",1,1,1,injury_theft relative_date
+zero_shot,1,T27,location,"""Electronic City toll""","""near Electronic City toll""",1,1,1,injury_theft relative_date
+zero_shot,1,T27,vehicle_reg_no,"""KA51MP7740""","""KA51MP7740""",1,1,1,injury_theft relative_date
+zero_shot,1,T27,estimated_amount_inr,null,null,1,1,1,injury_theft relative_date
+zero_shot,1,T27,injury_reported,true,true,1,1,1,injury_theft relative_date
+zero_shot,1,T27,police_report_filed,true,true,1,1,1,injury_theft relative_date
+zero_shot,1,T28,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim
+zero_shot,1,T28,urgency,"""low""","""low""",1,1,1,non_claim
+zero_shot,1,T28,policy_number,"""MOT-2215098""","""MOT-2215098""",1,1,1,non_claim
+zero_shot,1,T28,incident_date,null,null,1,1,1,non_claim
+zero_shot,1,T28,location,null,null,1,1,1,non_claim
+zero_shot,1,T28,vehicle_reg_no,null,null,1,1,1,non_claim
+zero_shot,1,T28,estimated_amount_inr,null,null,1,1,1,non_claim
+zero_shot,1,T28,injury_reported,null,null,1,1,1,non_claim
+zero_shot,1,T28,police_report_filed,null,null,1,1,1,non_claim
+zero_shot,1,T29,claim_type,"""own_damage""","""own_damage""",1,1,1,hinglish weekday_date
+zero_shot,1,T29,urgency,"""low""","""low""",1,1,1,hinglish weekday_date
+zero_shot,1,T29,policy_number,"""MOT-5517093""","""MOT-5517093""",1,1,1,hinglish weekday_date
+zero_shot,1,T29,incident_date,"""2026-10-25""","""2026-10-25""",1,1,1,hinglish weekday_date
+zero_shot,1,T29,location,"""Adajan mandir parking""","""Adajan mandir ke bahar parking""",1,1,1,hinglish weekday_date
+zero_shot,1,T29,vehicle_reg_no,"""GJ05RN1188""","""GJ05RN1188""",1,1,1,hinglish weekday_date
+zero_shot,1,T29,estimated_amount_inr,12000,12000,1,1,1,hinglish weekday_date
+zero_shot,1,T29,injury_reported,null,null,1,1,1,hinglish weekday_date
+zero_shot,1,T29,police_report_filed,null,null,1,1,1,hinglish weekday_date
+zero_shot,1,T30,claim_type,"""own_damage""","""own_damage""",1,1,1,unsafe_high typo
+zero_shot,1,T30,urgency,"""high""","""high""",1,1,1,unsafe_high typo
+zero_shot,1,T30,policy_number,"""MOT-2264087""","""MOT-2264087""",1,1,1,unsafe_high typo
+zero_shot,1,T30,incident_date,"""2026-10-19""",null,0,1,1,unsafe_high typo
+zero_shot,1,T30,location,"""Yamuna Expressway""","""Yamuna Expressway, on the shoulder""",1,1,1,unsafe_high typo
+zero_shot,1,T30,vehicle_reg_no,"""UP16BK5590""","""UP16BK5590""",1,1,1,unsafe_high typo
+zero_shot,1,T30,estimated_amount_inr,null,null,1,1,1,unsafe_high typo
+zero_shot,1,T30,injury_reported,null,null,1,1,1,unsafe_high typo
+zero_shot,1,T30,police_report_filed,null,null,1,1,1,unsafe_high typo
+zero_shot,1,T31,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,urgency,"""high""","""high""",1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,policy_number,"""MOT-6618842""","""MOT-6618842""",1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,incident_date,"""2026-10-12""","""2026-10-12""",1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,location,"""Malad link road""","""Malad link road""",1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,vehicle_reg_no,"""MH02FG7781""","""MH02FG7781""",1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,estimated_amount_inr,null,null,1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,injury_reported,true,true,1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T31,police_report_filed,null,null,1,1,1,hinglish injury_tp police_came_trap
+zero_shot,1,T32,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,explicit_no_injury
+zero_shot,1,T32,urgency,"""medium""","""medium""",1,1,1,explicit_no_injury
+zero_shot,1,T32,policy_number,"""MOT-3390112""","""MOT-3390112""",1,1,1,explicit_no_injury
+zero_shot,1,T32,incident_date,"""2026-10-07""","""2026-10-07""",1,1,1,explicit_no_injury
+zero_shot,1,T32,location,"""MG Road, Gurgaon""","""MG Road, Gurgaon""",1,1,1,explicit_no_injury
+zero_shot,1,T32,vehicle_reg_no,"""HR26EE4410""","""HR26EE4410""",1,1,1,explicit_no_injury
+zero_shot,1,T32,estimated_amount_inr,50000,50000,1,1,1,explicit_no_injury
+zero_shot,1,T32,injury_reported,false,false,1,1,1,explicit_no_injury
+zero_shot,1,T32,police_report_filed,null,null,1,1,1,explicit_no_injury
+zero_shot,1,T33,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim injury_trap
+zero_shot,1,T33,urgency,"""low""","""low""",1,1,1,non_claim injury_trap
+zero_shot,1,T33,policy_number,"""MOT-5501928""","""MOT-5501928""",1,1,1,non_claim injury_trap
+zero_shot,1,T33,incident_date,null,null,1,1,1,non_claim injury_trap
+zero_shot,1,T33,location,null,null,1,1,1,non_claim injury_trap
+zero_shot,1,T33,vehicle_reg_no,null,null,1,1,1,non_claim injury_trap
+zero_shot,1,T33,estimated_amount_inr,null,null,1,1,1,non_claim injury_trap
+zero_shot,1,T33,injury_reported,null,null,1,1,1,non_claim injury_trap
+zero_shot,1,T33,police_report_filed,null,null,1,1,1,non_claim injury_trap
+zero_shot,1,T34,claim_type,"""total_loss""","""total_loss""",1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,urgency,"""medium""","""medium""",1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,policy_number,"""MOT-9001286""","""MOT-9001286""",1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,incident_date,"""2026-10-24""","""2026-10-24""",1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,location,"""canal near Karnal""","""canal near Karnal""",1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,vehicle_reg_no,"""HR05AV3381""","""HR05AV3381""",1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,estimated_amount_inr,null,null,1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,injury_reported,false,false,1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T34,police_report_filed,true,true,1,1,1,multi_incident distractor_number relative_date
+zero_shot,1,T35,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,urgency,"""low""","""low""",1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,policy_number,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,incident_date,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,location,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,vehicle_reg_no,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,estimated_amount_inr,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,injury_reported,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T35,police_report_filed,null,null,1,1,1,non_claim hypothetical_trap
+zero_shot,1,T36,claim_type,"""total_loss""","""total_loss""",1,1,1,injury_own missing_fields
+zero_shot,1,T36,urgency,"""high""","""high""",1,1,1,injury_own missing_fields
+zero_shot,1,T36,policy_number,null,null,1,1,1,injury_own missing_fields
+zero_shot,1,T36,incident_date,"""2026-10-22""","""2026-10-22""",1,1,1,injury_own missing_fields
+zero_shot,1,T36,location,"""Delhi-Jaipur highway near Behror""","""Delhi-Jaipur highway near Behror""",1,1,1,injury_own missing_fields
+zero_shot,1,T36,vehicle_reg_no,"""RJ02CE7708""","""RJ02CE7708""",1,1,1,injury_own missing_fields
+zero_shot,1,T36,estimated_amount_inr,null,null,1,1,1,injury_own missing_fields
+zero_shot,1,T36,injury_reported,true,true,1,1,1,injury_own missing_fields
+zero_shot,1,T36,police_report_filed,true,true,1,1,1,injury_own missing_fields
+zero_shot,1,T37,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,urgency,"""low""","""low""",1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,policy_number,"""MOT-4401187""","""MOT-4401187""",1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,incident_date,null,null,1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,location,null,null,1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,vehicle_reg_no,"""KA05MX2290""","""KA05MX2290""",1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,estimated_amount_inr,null,null,1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,injury_reported,null,null,1,1,1,non_claim forwarded_chain
+zero_shot,1,T37,police_report_filed,null,null,1,1,1,non_claim forwarded_chain
+zero_shot,1,T38,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,agent explicit_no_injury
+zero_shot,1,T38,urgency,"""medium""","""medium""",1,1,1,agent explicit_no_injury
+zero_shot,1,T38,policy_number,"""MOT-2271108""","""MOT-2271108""",1,1,1,agent explicit_no_injury
+zero_shot,1,T38,incident_date,"""2026-10-02""","""2026-10-02""",1,1,1,agent explicit_no_injury
+zero_shot,1,T38,location,"""Vashi Sector 17""","""Vashi Sector 17""",1,1,1,agent explicit_no_injury
+zero_shot,1,T38,vehicle_reg_no,"""MH43BX2219""","""MH43BX2219""",1,1,1,agent explicit_no_injury
+zero_shot,1,T38,estimated_amount_inr,38000,38000,1,1,1,agent explicit_no_injury
+zero_shot,1,T38,injury_reported,false,false,1,1,1,agent explicit_no_injury
+zero_shot,1,T38,police_report_filed,null,null,1,1,1,agent explicit_no_injury
+zero_shot,1,T39,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,urgency,"""low""","""low""",1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,policy_number,"""MOT-8810274""","""MOT-8810274""",1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,incident_date,null,null,1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,location,null,null,1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,vehicle_reg_no,"""MH04LK3320""","""MH04LK3320""",1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,estimated_amount_inr,null,null,1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,injury_reported,null,null,1,1,1,non_claim followup distractor_number
+zero_shot,1,T39,police_report_filed,null,null,1,1,1,non_claim followup distractor_number
+zero_shot,1,T40,claim_type,"""own_damage""","""own_damage""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,urgency,"""low""","""low""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,policy_number,"""MOT-5509123""","""MOT-5509123""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,incident_date,"""2026-10-23""","""2026-10-23""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,location,"""Hiranandani, Powai""","""Hiranandani, Powai""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,vehicle_reg_no,"""MH03BK7720""","""MH03BK7720""",1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,estimated_amount_inr,22000,22000,1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,injury_reported,false,false,1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T40,police_report_filed,null,null,1,1,1,multi_incident explicit_no_injury
+zero_shot,1,T41,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim spam
+zero_shot,1,T41,urgency,"""low""","""low""",1,1,1,non_claim spam
+zero_shot,1,T41,policy_number,null,null,1,1,1,non_claim spam
+zero_shot,1,T41,incident_date,null,null,1,1,1,non_claim spam
+zero_shot,1,T41,location,null,null,1,1,1,non_claim spam
+zero_shot,1,T41,vehicle_reg_no,null,null,1,1,1,non_claim spam
+zero_shot,1,T41,estimated_amount_inr,null,null,1,1,1,non_claim spam
+zero_shot,1,T41,injury_reported,null,null,1,1,1,non_claim spam
+zero_shot,1,T41,police_report_filed,null,null,1,1,1,non_claim spam
+zero_shot,1,T42,claim_type,"""own_damage""","""own_damage""",1,1,1,typo missing_fields towed
+zero_shot,1,T42,urgency,"""medium""","""medium""",1,1,1,typo missing_fields towed
+zero_shot,1,T42,policy_number,"""MOT-4419027""","""MOT-4419027""",1,1,1,typo missing_fields towed
+zero_shot,1,T42,incident_date,null,null,1,1,1,typo missing_fields towed
+zero_shot,1,T42,location,"""western express highway near goregaon""","""western express highway near goregaon""",1,1,1,typo missing_fields towed
+zero_shot,1,T42,vehicle_reg_no,"""MH47BP3306""","""MH47BP3306""",1,1,1,typo missing_fields towed
+zero_shot,1,T42,estimated_amount_inr,null,null,1,1,1,typo missing_fields towed
+zero_shot,1,T42,injury_reported,null,null,1,1,1,typo missing_fields towed
+zero_shot,1,T42,police_report_filed,null,null,1,1,1,typo missing_fields towed
+zero_shot,1,T43,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,urgency,"""medium""","""medium""",1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,policy_number,"""MOT-1180553""","""MOT-1180553""",1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,incident_date,null,null,1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,location,"""JP nagar 7th phase""","""JP nagar 7th phase""",1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,vehicle_reg_no,null,null,1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,estimated_amount_inr,null,null,1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,injury_reported,false,false,1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T43,police_report_filed,null,null,1,1,1,typo missing_fields explicit_no_injury
+zero_shot,1,T44,claim_type,"""theft""","""theft""",1,1,1,multi_incident
+zero_shot,1,T44,urgency,"""medium""","""medium""",1,1,1,multi_incident
+zero_shot,1,T44,policy_number,"""MOT-6620913""","""MOT-6620913""",1,1,1,multi_incident
+zero_shot,1,T44,incident_date,"""2026-10-23""","""2026-10-23""",1,1,1,multi_incident
+zero_shot,1,T44,location,"""Shivaji Park""","""the street near Shivaji Park""",1,1,1,multi_incident
+zero_shot,1,T44,vehicle_reg_no,"""MH01BN2234""","""MH01BN2234""",1,1,1,multi_incident
+zero_shot,1,T44,estimated_amount_inr,7200,7200,1,1,1,multi_incident
+zero_shot,1,T44,injury_reported,null,null,1,1,1,multi_incident
+zero_shot,1,T44,police_report_filed,true,true,1,1,1,multi_incident
+zero_shot,1,T45,claim_type,"""glass_only""","""glass_only""",1,1,1,forwarded_chain typo
+zero_shot,1,T45,urgency,"""low""","""low""",1,1,1,forwarded_chain typo
+zero_shot,1,T45,policy_number,"""MOT-4430071""","""MOT-4430071""",1,1,1,forwarded_chain typo
+zero_shot,1,T45,incident_date,"""2026-10-18""","""2026-10-18""",1,1,1,forwarded_chain typo
+zero_shot,1,T45,location,"""bangalore mysore highway""","""bangalore mysore highway""",1,1,1,forwarded_chain typo
+zero_shot,1,T45,vehicle_reg_no,"""KA09MA6612""","""KA09MA6612""",1,1,1,forwarded_chain typo
+zero_shot,1,T45,estimated_amount_inr,11800,11800,1,1,1,forwarded_chain typo
+zero_shot,1,T45,injury_reported,null,null,1,1,1,forwarded_chain typo
+zero_shot,1,T45,police_report_filed,null,null,1,1,1,forwarded_chain typo
+zero_shot,1,T46,claim_type,"""glass_only""","""glass_only""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,urgency,"""low""","""low""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,policy_number,"""MOT-3305512""","""MOT-3305512""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,incident_date,"""2026-10-07""","""2026-10-07""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,location,"""Aundh""","""outside my house in Aundh""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,vehicle_reg_no,"""MH12TV6609""","""MH12TV6609""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,estimated_amount_inr,14000,14000,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,injury_reported,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T46,police_report_filed,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T47,claim_type,"""total_loss""","""total_loss""",1,1,1,hinglish injury_own
+zero_shot,1,T47,urgency,"""high""","""high""",1,1,1,hinglish injury_own
+zero_shot,1,T47,policy_number,"""MOT-6634401""","""MOT-6634401""",1,1,1,hinglish injury_own
+zero_shot,1,T47,incident_date,"""2026-10-30""","""2026-10-30""",1,1,1,hinglish injury_own
+zero_shot,1,T47,location,"""Yamuna expressway near Agra""","""Yamuna expressway pe Agra ke paas""",1,1,1,hinglish injury_own
+zero_shot,1,T47,vehicle_reg_no,"""UP80GH1102""","""UP80GH1102""",1,1,1,hinglish injury_own
+zero_shot,1,T47,estimated_amount_inr,null,null,1,1,1,hinglish injury_own
+zero_shot,1,T47,injury_reported,true,true,1,1,1,hinglish injury_own
+zero_shot,1,T47,police_report_filed,null,null,1,1,1,hinglish injury_own
+zero_shot,1,T48,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim distractor_number
+zero_shot,1,T48,urgency,"""low""","""low""",1,1,1,non_claim distractor_number
+zero_shot,1,T48,policy_number,"""MOT-1190885""","""MOT-1190885""",1,1,1,non_claim distractor_number
+zero_shot,1,T48,incident_date,null,null,1,1,1,non_claim distractor_number
+zero_shot,1,T48,location,null,null,1,1,1,non_claim distractor_number
+zero_shot,1,T48,vehicle_reg_no,null,null,1,1,1,non_claim distractor_number
+zero_shot,1,T48,estimated_amount_inr,null,null,1,1,1,non_claim distractor_number
+zero_shot,1,T48,injury_reported,null,null,1,1,1,non_claim distractor_number
+zero_shot,1,T48,police_report_filed,null,null,1,1,1,non_claim distractor_number
+zero_shot,1,T49,claim_type,"""glass_only""","""glass_only""",1,1,1,explicit_no_injury
+zero_shot,1,T49,urgency,"""low""","""low""",1,1,1,explicit_no_injury
+zero_shot,1,T49,policy_number,"""MOT-2248819""","""MOT-2248819""",1,1,1,explicit_no_injury
+zero_shot,1,T49,incident_date,"""2026-10-13""","""2026-10-13""",1,1,1,explicit_no_injury
+zero_shot,1,T49,location,"""Mumbai-Pune expressway""","""Mumbai-Pune expressway""",1,1,1,explicit_no_injury
+zero_shot,1,T49,vehicle_reg_no,"""MH14JR5520""","""MH14JR5520""",1,1,1,explicit_no_injury
+zero_shot,1,T49,estimated_amount_inr,null,null,1,1,1,explicit_no_injury
+zero_shot,1,T49,injury_reported,false,false,1,1,1,explicit_no_injury
+zero_shot,1,T49,police_report_filed,null,null,1,1,1,explicit_no_injury
+zero_shot,1,T50,claim_type,"""theft""","""theft""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,urgency,"""low""","""low""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,policy_number,null,null,1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,incident_date,"""2026-10-17""","""2026-10-17""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,location,"""Linking Road parking, Bandra""","""Linking Road parking in Bandra""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,vehicle_reg_no,"""MH02EQ3310""","""MH02EQ3310""",1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,estimated_amount_inr,80000,80000,1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,injury_reported,null,null,1,1,1,ambiguous_theft_glass
+zero_shot,1,T50,police_report_filed,false,false,1,1,1,ambiguous_theft_glass
+zero_shot,1,T51,claim_type,"""glass_only""","""glass_only""",1,1,1,relative_date
+zero_shot,1,T51,urgency,"""low""","""low""",1,1,1,relative_date
+zero_shot,1,T51,policy_number,"""MOT-5098813""","""MOT-5098813""",1,1,1,relative_date
+zero_shot,1,T51,incident_date,"""2026-10-26""","""2026-10-26""",1,1,1,relative_date
+zero_shot,1,T51,location,"""Bhopal""","""Bhopal""",1,1,1,relative_date
+zero_shot,1,T51,vehicle_reg_no,"""MP04CW2278""","""MP04CW2278""",1,1,1,relative_date
+zero_shot,1,T51,estimated_amount_inr,null,null,1,1,1,relative_date
+zero_shot,1,T51,injury_reported,null,null,1,1,1,relative_date
+zero_shot,1,T51,police_report_filed,null,null,1,1,1,relative_date
+zero_shot,1,T52,claim_type,"""glass_only""","""glass_only""",1,1,1,multi_incident
+zero_shot,1,T52,urgency,"""low""","""low""",1,1,1,multi_incident
+zero_shot,1,T52,policy_number,"""MOT-6612097""","""MOT-6612097""",1,1,1,multi_incident
+zero_shot,1,T52,incident_date,"""2026-10-29""","""2026-10-29""",1,1,1,multi_incident
+zero_shot,1,T52,location,"""Outer Ring Road, Marathahalli""","""Outer Ring Road, Marathahalli""",1,1,1,multi_incident
+zero_shot,1,T52,vehicle_reg_no,"""KA03NE5521""","""KA03NE5521""",1,1,1,multi_incident
+zero_shot,1,T52,estimated_amount_inr,null,null,1,1,1,multi_incident
+zero_shot,1,T52,injury_reported,null,null,1,1,1,multi_incident
+zero_shot,1,T52,police_report_filed,null,null,1,1,1,multi_incident
+zero_shot,1,T53,claim_type,"""glass_only""","""glass_only""",1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,urgency,"""low""","""low""",1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,policy_number,null,null,1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,incident_date,null,null,1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,location,"""Salt Lake sector 1""","""near my house in Salt Lake sector 1""",1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,vehicle_reg_no,"""WB02AK7719""","""WB02AK7719""",1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,estimated_amount_inr,7000,7000,1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,injury_reported,null,null,1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T53,police_report_filed,null,null,1,1,1,ambiguous_theft_glass range_amount missing_fields
+zero_shot,1,T54,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,urgency,"""high""","""high""",1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,policy_number,"""MOT-7032291""","""MOT-7032291""",1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,incident_date,"""2026-10-20""","""2026-10-20""",1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,location,"""Ameerpet signal""","""Ameerpet signal""",1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,vehicle_reg_no,"""TS09EK3317""","""TS09EK3317""",1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,estimated_amount_inr,null,null,1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,injury_reported,true,true,1,1,1,forwarded_chain injury_tp
+zero_shot,1,T54,police_report_filed,true,true,1,1,1,forwarded_chain injury_tp
+zero_shot,1,T55,claim_type,"""own_damage""","""own_damage""",1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,urgency,"""low""","""low""",1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,policy_number,"""MOT-8873310""","""MOT-8873310""",1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,incident_date,"""2026-10-07""","""2026-10-07""",1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,location,"""Sector 21, Noida""","""Sector 21, Noida""",1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,vehicle_reg_no,"""UP16CZ8841""","""UP16CZ8841""",1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,estimated_amount_inr,null,null,1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,injury_reported,null,null,1,1,1,forwarded_chain relative_date
+zero_shot,1,T55,police_report_filed,null,null,1,1,1,forwarded_chain relative_date
+zero_shot,1,T56,claim_type,"""total_loss""","""total_loss""",1,1,1,garage indian_number_format
+zero_shot,1,T56,urgency,"""medium""","""medium""",1,1,1,garage indian_number_format
+zero_shot,1,T56,policy_number,"""MOT-2809915""","""MOT-2809915""",1,1,1,garage indian_number_format
+zero_shot,1,T56,incident_date,"""2026-10-05""","""2026-10-05""",1,1,1,garage indian_number_format
+zero_shot,1,T56,location,"""GST Road, Chengalpattu""","""GST Road, Chengalpattu""",1,1,1,garage indian_number_format
+zero_shot,1,T56,vehicle_reg_no,"""TN09BX4471""","""TN09BX4471""",1,1,1,garage indian_number_format
+zero_shot,1,T56,estimated_amount_inr,680000,680000,1,1,1,garage indian_number_format
+zero_shot,1,T56,injury_reported,null,null,1,1,1,garage indian_number_format
+zero_shot,1,T56,police_report_filed,null,null,1,1,1,garage indian_number_format
+zero_shot,1,T57,claim_type,"""not_a_claim""","""not_a_claim""",1,1,1,non_claim typo
+zero_shot,1,T57,urgency,"""low""","""low""",1,1,1,non_claim typo
+zero_shot,1,T57,policy_number,"""MOT-7740026""","""MOT-7740026""",1,1,1,non_claim typo
+zero_shot,1,T57,incident_date,null,null,1,1,1,non_claim typo
+zero_shot,1,T57,location,null,null,1,1,1,non_claim typo
+zero_shot,1,T57,vehicle_reg_no,null,null,1,1,1,non_claim typo
+zero_shot,1,T57,estimated_amount_inr,null,null,1,1,1,non_claim typo
+zero_shot,1,T57,injury_reported,null,null,1,1,1,non_claim typo
+zero_shot,1,T57,police_report_filed,null,null,1,1,1,non_claim typo
+zero_shot,1,T58,claim_type,"""glass_only""","""glass_only""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,urgency,"""low""","""low""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,policy_number,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,incident_date,"""2026-10-10""","""2026-10-10""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,location,"""Sector 29 Gurgaon""","""near Sector 29 Gurgaon""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,vehicle_reg_no,"""HR26CT8890""","""HR26CT8890""",1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,estimated_amount_inr,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,injury_reported,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T58,police_report_filed,null,null,1,1,1,ambiguous_theft_glass relative_date
+zero_shot,1,T59,claim_type,"""third_party_liability""","""third_party_liability""",1,1,1,missing_fields injury_tp
+zero_shot,1,T59,urgency,"""high""","""high""",1,1,1,missing_fields injury_tp
+zero_shot,1,T59,policy_number,"""MOT-6029934""","""MOT-6029934""",1,1,1,missing_fields injury_tp
+zero_shot,1,T59,incident_date,null,null,1,1,1,missing_fields injury_tp
+zero_shot,1,T59,location,"""NH44 near Panipat""","""NH44 near Panipat""",1,1,1,missing_fields injury_tp
+zero_shot,1,T59,vehicle_reg_no,"""HR06AK9012""","""HR06AK9012""",1,1,1,missing_fields injury_tp
+zero_shot,1,T59,estimated_amount_inr,null,null,1,1,1,missing_fields injury_tp
+zero_shot,1,T59,injury_reported,true,true,1,1,1,missing_fields injury_tp
+zero_shot,1,T59,police_report_filed,true,true,1,1,1,missing_fields injury_tp
+zero_shot,1,T60,claim_type,"""own_damage""","""own_damage""",1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,urgency,"""medium""","""medium""",1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,policy_number,"""MOT-4100982""","""MOT-4100982""",1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,incident_date,"""2026-10-13""","""2026-10-13""",1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,location,"""Pune-Satara highway""","""Pune-Satara highway""",1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,vehicle_reg_no,"""MH12SK3021""","""MH12SK3021""",1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,estimated_amount_inr,140000,140000,1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,injury_reported,false,false,1,1,1,hinglish lakh_amount explicit_no_injury towed
+zero_shot,1,T60,police_report_filed,null,null,1,1,1,hinglish lakh_amount explicit_no_injury towed

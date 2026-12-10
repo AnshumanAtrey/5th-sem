@@ -1,0 +1,6 @@
+# raw downloads: pipeline step 1 re-fetches them
+data/raw/
+# trained model: pipeline step 3 rebuilds it in seconds
+models/
+results/llm_full_run.log
+.pytest_cache/

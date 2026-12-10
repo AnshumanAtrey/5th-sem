@@ -1,0 +1,41 @@
+2026-11-04 04:12:07 INFO    rebuild: collection policylens_v1_fixed dropped and recreated
+2026-11-04 04:12:07 INFO    run start | collection=policylens_v1_fixed strategy=fixed | 35 files in /Users/atrey/Desktop/class/5th-sem/LLMs, RAG & Agentic AI/Assignment_1_2 - Applied LLM Engineering/CS2_PolicyLens/data/pdfs | 35 manifest rows | 0 chunks already indexed
+2026-11-04 04:12:16 INFO    [1/35] bajaj_housing_fpc_2026: 16 pages (0 OCR, 0 two-column, 0 tables) -> 17 chunks | removed 15 header/footer lines (0.5% of chars)
+2026-11-04 04:12:17 INFO    [2/35] cbdt_circular_22_2017: 1 pages (0 OCR, 0 two-column, 0 tables) -> 1 chunks | removed 0 header/footer lines (0.0% of chars)
+2026-11-04 04:12:32 INFO    [3/35] dpdp_act_2023: 21 pages (0 OCR, 0 two-column, 0 tables) -> 35 chunks | removed 0 header/footer lines (0.0% of chars) | 1 Hindi blocks kept out
+2026-11-04 04:12:48 INFO    [4/35] dpdp_rules_2025: 41 pages (0 OCR, 0 two-column, 13 tables) -> 33 chunks | removed 54 header/footer lines (0.9% of chars) | 631 Hindi blocks kept out
+2026-11-04 04:12:51 INFO    [5/35] fiu_pmla_obligations_brochure: 2 pages (0 OCR, 1 two-column, 1 tables) -> 9 chunks | removed 0 header/footer lines (0.0% of chars)
+2026-11-04 04:13:06 INFO    [6/35] itd_say_no_to_cash: 8 pages (8 OCR, 0 two-column, 0 tables) -> 6 chunks | removed 0 header/footer lines (0.0% of chars)
+2026-11-04 04:13:10 INFO    [7/35] muthoot_auction_policy_2026: 8 pages (0 OCR, 0 two-column, 1 tables) -> 11 chunks | removed 7 header/footer lines (0.2% of chars)
+2026-11-04 04:13:14 INFO    [8/35] muthoot_interest_rate_policy_2025: 6 pages (0 OCR, 0 two-column, 0 tables) -> 9 chunks | removed 6 header/footer lines (0.0% of chars)
+2026-11-04 04:13:21 INFO    [9/35] muthoot_loan_policy_2026: 18 pages (0 OCR, 0 two-column, 4 tables) -> 19 chunks | removed 0 header/footer lines (0.0% of chars)
+2026-11-04 04:13:29 INFO    [10/35] pml_amendment_2005_12: 2 pages (2 OCR, 0 two-column, 0 tables) -> 2 chunks | removed 0 header/footer lines (0.0% of chars) | 14 Hindi blocks kept out
+2026-11-04 04:13:41 INFO    [11/35] pml_amendment_2007_05: 3 pages (3 OCR, 0 two-column, 0 tables) -> 3 chunks | removed 0 header/footer lines (0.0% of chars) | 14 Hindi blocks kept out
+2026-11-04 04:13:51 INFO    [12/35] pml_amendment_2010_02: 2 pages (2 OCR, 0 two-column, 0 tables) -> 3 chunks | removed 0 header/footer lines (0.0% of chars) | 14 Hindi blocks kept out
+2026-11-04 04:14:01 INFO    [13/35] pml_amendment_2010_06: 4 pages (2 OCR incl. 2 with a garbled text layer, 0 two-column, 0 tables) -> 3 chunks | removed 1 header/footer lines (0.0% of chars) | 17 Hindi blocks kept out
+2026-11-04 04:14:15 INFO    [14/35] pml_amendment_2010_12: 3 pages (3 OCR, 0 two-column, 0 tables) -> 4 chunks | removed 0 header/footer lines (0.0% of chars) | 28 Hindi blocks kept out
+2026-11-04 04:14:24 INFO    [15/35] pml_amendment_2015_09: 2 pages (2 OCR, 0 two-column, 0 tables) -> 2 chunks | removed 0 header/footer lines (0.0% of chars) | 6 Hindi blocks kept out
+2026-11-04 04:14:38 INFO    [16/35] pml_rules_2005_consolidated: 25 pages (0 OCR, 0 two-column, 0 tables) -> 31 chunks | removed 0 header/footer lines (0.0% of chars) | 4 Hindi blocks kept out
+2026-11-04 04:15:24 INFO    [17/35] pml_rules_2005_gazette: 13 pages (13 OCR, 0 two-column, 0 tables) -> 8 chunks | removed 1 header/footer lines (0.0% of chars) | 105 Hindi blocks kept out
+2026-11-04 04:15:33 INFO    [18/35] rbi_bulletin_nbfc_review_2026: 11 pages (0 OCR, 6 two-column, 4 tables) -> 23 chunks | removed 44 header/footer lines (2.7% of chars)
+2026-11-04 04:15:33 INFO    [19/35] rbi_cash_disbursal_2017: 1 pages (0 OCR, 0 two-column, 0 tables) -> 1 chunks | removed 0 header/footer lines (0.0% of chars) | 2 Hindi blocks kept out
+2026-11-04 04:15:50 INFO    [20/35] rbi_gold_silver_lending_2025: 16 pages (0 OCR, 0 two-column, 5 tables) -> 25 chunks | removed 16 header/footer lines (0.1% of chars) | 1 Hindi blocks kept out
+2026-11-04 04:17:29 INFO    [21/35] rbi_md_kyc_2016: 107 pages (0 OCR, 0 two-column, 21 tables) -> 144 chunks | removed 106 header/footer lines (0.1% of chars)
+2026-11-04 04:18:09 INFO    [22/35] rbi_nbfc_capital_adequacy_2025: 58 pages (0 OCR, 0 two-column, 14 tables) -> 61 chunks | removed 57 header/footer lines (0.1% of chars)
+2026-11-04 04:19:14 INFO    [23/35] rbi_nbfc_credit_facilities_2025: 54 pages (0 OCR, 0 two-column, 5 tables) -> 48 chunks | removed 53 header/footer lines (0.1% of chars) | 1 Hindi blocks kept out
+2026-11-04 04:19:40 INFO    [24/35] rbi_nbfc_credit_risk_transfer_2025: 41 pages (0 OCR, 0 two-column, 0 tables) -> 40 chunks | removed 40 header/footer lines (0.1% of chars)
+2026-11-04 04:20:41 INFO    [25/35] rbi_nbfc_cyber_tech_2026: 47 pages (0 OCR, 0 two-column, 0 tables) -> 36 chunks | removed 138 header/footer lines (6.0% of chars) | 1 Hindi blocks kept out
+2026-11-04 04:21:28 INFO    [26/35] rbi_nbfc_fraud_risk_2026: 24 pages (0 OCR, 0 two-column, 0 tables) -> 19 chunks | removed 45 header/footer lines (3.2% of chars) | 2 Hindi blocks kept out
+2026-11-04 04:21:58 INFO    [27/35] rbi_nbfc_internal_ombudsman_2026: 18 pages (0 OCR, 0 two-column, 6 tables) -> 17 chunks | removed 17 header/footer lines (0.1% of chars)
+2026-11-04 04:22:41 INFO    [28/35] rbi_nbfc_iracp_2025: 26 pages (0 OCR, 0 two-column, 5 tables) -> 23 chunks | removed 24 header/footer lines (0.1% of chars)
+2026-11-04 04:24:03 INFO    [29/35] rbi_nbfc_kyc_2025: 96 pages (0 OCR, 0 two-column, 0 tables) -> 99 chunks | removed 95 header/footer lines (0.1% of chars) | 1 Hindi blocks kept out
+2026-11-04 04:24:29 INFO    [30/35] rbi_nbfc_microfinance_2025: 19 pages (0 OCR, 0 two-column, 0 tables) -> 15 chunks | removed 18 header/footer lines (0.1% of chars)
+2026-11-04 04:25:54 INFO    [31/35] rbi_nbfc_outsourcing_2025: 46 pages (0 OCR, 0 two-column, 1 tables) -> 40 chunks | removed 45 header/footer lines (0.1% of chars)
+2026-11-04 04:27:19 INFO    [32/35] rbi_nbfc_rbc_2025: 36 pages (0 OCR, 0 two-column, 7 tables) -> 38 chunks | removed 34 header/footer lines (0.1% of chars)
+2026-11-04 04:28:04 INFO    [33/35] rbi_nbfc_sbr_2025: 31 pages (0 OCR, 0 two-column, 1 tables) -> 33 chunks | removed 30 header/footer lines (0.1% of chars)
+2026-11-04 04:28:14 INFO    [34/35] shriram_interest_rate_policy_2026: 10 pages (0 OCR, 0 two-column, 6 tables) -> 10 chunks | removed 0 header/footer lines (0.0% of chars)
+2026-11-04 04:28:22 INFO    [35/35] shriram_loan_recovery_policy_2026: 11 pages (0 OCR, 0 two-column, 0 tables) -> 11 chunks | removed 0 header/footer lines (0.0% of chars)
+2026-11-04 04:28:22 INFO    version: rbi_nbfc_credit_facilities_2025 supersedes rbi_gold_silver_lending_2025 -> old chunks marked is_current=false
+2026-11-04 04:28:22 INFO    version: rbi_nbfc_kyc_2025 supersedes rbi_md_kyc_2016 -> old chunks marked is_current=false
+2026-11-04 04:28:22 INFO    run summary | {"new": 35, "replaced": 0, "skipped_unchanged": 0, "failed": 0, "not_in_manifest": 0, "pages": 827, "ocr_pages": 35, "low_conf_ocr_pages": 0, "chunks_added": 879, "chunks_deleted": 0, "parse_s": 180.7, "embed_s": 787.3, "garbled_layer_pages": 2, "hindi_blocks_skipped": 842, "collection": "policylens_v1_fixed", "strategy": "fixed", "files": 35, "chunks_before": 0, "chunks_after": 879, "duplicate_chunks": 0, "seconds": 974.8, "embed_tokens": 468139, "peak_rss_mb": 1412, "seconds_per_100_pages": 117.0}
+2026-11-04 04:28:22 INFO    collection policylens_v1_fixed: 0 -> 879 chunks (+879) | duplicates: 0 | failed files: 0 | 975s

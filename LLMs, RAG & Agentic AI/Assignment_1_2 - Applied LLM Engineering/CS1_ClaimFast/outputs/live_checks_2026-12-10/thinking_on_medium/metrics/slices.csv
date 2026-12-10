@@ -1,0 +1,8 @@
+prompt,slice,n,claim_type_acc,urgency_acc,fully_correct
+zero_shot,ambiguous_theft_glass,8,1.0,1.0,0.875
+zero_shot,multi_incident,6,1.0,1.0,1.0
+zero_shot,hinglish,14,1.0,1.0,1.0
+zero_shot,forwarded_chain,5,1.0,1.0,1.0
+zero_shot,non_claim,13,1.0,1.0,1.0
+zero_shot,typo,7,1.0,1.0,0.8571
+zero_shot,relative_date,18,1.0,1.0,0.9444

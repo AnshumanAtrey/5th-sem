@@ -1,0 +1,7 @@
+2026-11-04 05:06:54 INFO    run start | collection=policylens_v1 strategy=structure | 1 files in /private/tmp/claude-501/-Users-atrey-Desktop-class/5510d479-5561-4ff8-8d2e-5e13e654d2ab/scratchpad/revised_input | 35 manifest rows | 715 chunks already indexed
+2026-11-04 05:06:56 INFO    [1/1] muthoot_interest_rate_policy_2025: CHANGED (sha256 7da3bce107... -> f91ac6ba0e...), deleted 6 old chunks
+2026-11-04 05:06:56 INFO    [1/1] muthoot_interest_rate_policy_2025: 7 pages (0 OCR, 0 two-column, 0 tables) -> 6 chunks | removed 6 header/footer lines (0.1% of chars)
+2026-11-04 05:06:56 INFO    version: rbi_nbfc_credit_facilities_2025 supersedes rbi_gold_silver_lending_2025 -> old chunks marked is_current=false
+2026-11-04 05:06:56 INFO    version: rbi_nbfc_kyc_2025 supersedes rbi_md_kyc_2016 -> old chunks marked is_current=false
+2026-11-04 05:06:56 INFO    run summary | {"new": 0, "replaced": 1, "skipped_unchanged": 0, "failed": 0, "not_in_manifest": 0, "pages": 7, "ocr_pages": 0, "low_conf_ocr_pages": 0, "chunks_added": 6, "chunks_deleted": 6, "parse_s": 0.4, "embed_s": 1.4, "garbled_layer_pages": 0, "hindi_blocks_skipped": 0, "collection": "policylens_v1", "strategy": "structure", "files": 1, "chunks_before": 715, "chunks_after": 715, "duplicate_chunks": 0, "seconds": 2.2, "embed_tokens": 3719, "peak_rss_mb": 605, "seconds_per_100_pages": 25.7}
+2026-11-04 05:06:56 INFO    collection policylens_v1: 715 -> 715 chunks (+0) | duplicates: 0 | failed files: 0 | 2s

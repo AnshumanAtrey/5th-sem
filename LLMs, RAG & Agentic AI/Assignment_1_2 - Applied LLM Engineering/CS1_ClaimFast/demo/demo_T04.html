@@ -1,0 +1,69 @@
+<!doctype html><html><head><meta charset=utf-8><title>ClaimFast demo T04</title><style>body{font-family:-apple-system,"Helvetica Neue",Arial,sans-serif;background:#f6f7f9;color:#1d2433;margin:0;padding:24px}
+h1{font-size:20px;margin:0 0 4px} .sub{color:#5b6475;font-size:13px;margin-bottom:16px}
+.msg{background:#fff;border:1px solid #dfe3ea;border-radius:10px;padding:14px 16px;margin-bottom:16px}
+.msg pre{white-space:pre-wrap;font-family:inherit;font-size:15px;margin:6px 0 0}
+.grid{display:grid;grid-template-columns:repeat(2,1fr);gap:14px}
+.card{background:#fff;border:1px solid #dfe3ea;border-radius:10px;padding:12px 14px}
+.card h2{font-size:15px;margin:0 0 2px} .meta{color:#5b6475;font-size:12px;margin-bottom:8px}
+.raw{background:#f3f5f9;border-radius:6px;padding:8px;font:12px/1.4 Menlo,monospace;white-space:pre-wrap;max-height:230px;overflow:hidden}
+table{border-collapse:collapse;width:100%;font-size:12.5px;margin-top:8px} td,th{border-bottom:1px solid #eceff4;padding:3px 4px;text-align:left}
+.ok{color:#137a3a;font-weight:600} .no{color:#b42318;font-weight:600} .score{font-size:13px;font-weight:600;margin-top:6px}</style></head><body>
+<h1>ClaimFast · one message through every prompt</h1>
+<div class=sub>claude-haiku-4-5 via the Anthropic Messages API · thinking disabled · temperature 0 · test message T04 (ambiguous_theft_glass, relative_date) · logged run 1</div>
+<div class=msg><b>received 2026-10-30 via webform (customer)</b><pre>Overnight someone broke my front quarter glass and stole the airbag control unit and the steering-mounted controls. Car was parked outside my building in Sector 62, Noida. It&#x27;s still drivable. FIR lodged. Dealer quote is 46k. UP 16 DG 5509.</pre>
+<div class=meta style="margin-top:8px">gold: claim_type=&quot;theft&quot;, urgency=&quot;low&quot;, policy_number=null, incident_date=&quot;2026-10-29&quot;, location=&quot;Sector 62, Noida&quot;, vehicle_reg_no=&quot;UP16DG5509&quot;, estimated_amount_inr=46000, injury_reported=null, police_report_filed=true</div></div>
+<div class=grid><div class=card><h2>A zero-shot</h2>
+<div class=meta>1244 tokens in · 99 out · 1.39s · $1.739 per 1,000 such messages</div>
+<div class=raw>```json
+{&quot;claim_type&quot;: &quot;theft&quot;, &quot;urgency&quot;: &quot;medium&quot;, &quot;policy_number&quot;: null, &quot;incident_date&quot;: &quot;2026-10-29&quot;, &quot;location&quot;: &quot;Sector 62, Noida&quot;, &quot;vehicle_reg_no&quot;: &quot;UP16DG5509&quot;, &quot;estimated_amount_inr&quot;: 46000, &quot;injury_reported&quot;: null, &quot;police_report_filed&quot;: true}
+```</div>
+<table><tr><th>field</th><th>model</th><th></th></tr><tr><td>claim_type</td><td>&quot;theft&quot;</td><td class=ok>✓</td></tr><tr><td>urgency</td><td>&quot;medium&quot;</td><td class=no>✗</td></tr><tr><td>policy_number</td><td>null</td><td class=ok>✓</td></tr><tr><td>incident_date</td><td>&quot;2026-10-29&quot;</td><td class=ok>✓</td></tr><tr><td>location</td><td>&quot;Sector 62, Noida&quot;</td><td class=ok>✓</td></tr><tr><td>vehicle_reg_no</td><td>&quot;UP16DG5509&quot;</td><td class=ok>✓</td></tr><tr><td>estimated_amount_inr</td><td>46000</td><td class=ok>✓</td></tr><tr><td>injury_reported</td><td>null</td><td class=ok>✓</td></tr><tr><td>police_report_filed</td><td>true</td><td class=ok>✓</td></tr></table>
+<div class=score>8/9 correct · JSON valid</div></div><div class=card><h2>B few-shot k=8</h2>
+<div class=meta>2643 tokens in · 101 out · 1.15s · $3.148 per 1,000 such messages</div>
+<div class=raw>```json
+{&quot;claim_type&quot;: &quot;theft&quot;, &quot;urgency&quot;: &quot;medium&quot;, &quot;policy_number&quot;: null, &quot;incident_date&quot;: &quot;2026-10-30&quot;, &quot;location&quot;: &quot;outside building Sector 62 Noida&quot;, &quot;vehicle_reg_no&quot;: &quot;UP16DG5509&quot;, &quot;estimated_amount_inr&quot;: 46000, &quot;injury_reported&quot;: null, &quot;police_report_filed&quot;: true}
+```</div>
+<table><tr><th>field</th><th>model</th><th></th></tr><tr><td>claim_type</td><td>&quot;theft&quot;</td><td class=ok>✓</td></tr><tr><td>urgency</td><td>&quot;medium&quot;</td><td class=no>✗</td></tr><tr><td>policy_number</td><td>null</td><td class=ok>✓</td></tr><tr><td>incident_date</td><td>&quot;2026-10-30&quot;</td><td class=no>✗</td></tr><tr><td>location</td><td>&quot;outside building Sector 62 Noida&quot;</td><td class=ok>✓</td></tr><tr><td>vehicle_reg_no</td><td>&quot;UP16DG5509&quot;</td><td class=ok>✓</td></tr><tr><td>estimated_amount_inr</td><td>46000</td><td class=ok>✓</td></tr><tr><td>injury_reported</td><td>null</td><td class=ok>✓</td></tr><tr><td>police_report_filed</td><td>true</td><td class=ok>✓</td></tr></table>
+<div class=score>7/9 correct · JSON valid</div></div><div class=card><h2>C chain-of-thought</h2>
+<div class=meta>1284 tokens in · 525 out · 4.78s · $3.909 per 1,000 such messages</div>
+<div class=raw>&lt;reasoning&gt;
+Let me analyze this message step by step:
+
+1. **What happened**: Someone broke the front quarter glass and stole two items: the airbag control unit and steering-mounted controls. The vehicle was parked outside the building.
+
+2. **Incident type analysis**:
+   - Glass was broken: glass_only consideration
+   - Items were stolen: theft consideration
+   - The theft label applies because parts/items inside the vehicle were stolen
+   - Even though glass was broken, the primary incident is theft (theft &gt; glass_only)
+   - The vehicle is still drivable, so it&#x27;s not total_loss
+   - No third party is mentioned as hurt or damaged
+   - **Label: theft** (the airbag control unit and steering controls are parts/items stolen from the vehicle)
+
+3. **Urgency assessment**:
+   - No one is hurt (injury_reported = null, not mentioned)
+   - Vehicle is still drivable
+   - People are safe
+   - Stolen parts that leave the vehicle drivable = low urgency
+   - **Urgency: low**
+
+4. **Fields extraction**:
+   - **policy_number**: Not provided in the message
+   - **incident_date**: &quot;Overnight&quot; with received date 2026-10-30 = the incident happened the night before, so 2026-10-29
+   - **location**: &quot;outsid</div>
+<table><tr><th>field</th><th>model</th><th></th></tr><tr><td>claim_type</td><td>&quot;theft&quot;</td><td class=ok>✓</td></tr><tr><td>urgency</td><td>&quot;low&quot;</td><td class=ok>✓</td></tr><tr><td>policy_number</td><td>null</td><td class=ok>✓</td></tr><tr><td>incident_date</td><td>&quot;2026-10-29&quot;</td><td class=ok>✓</td></tr><tr><td>location</td><td>&quot;outside my building in Sector 62, Noida&quot;</td><td class=ok>✓</td></tr><tr><td>vehicle_reg_no</td><td>&quot;UP16DG5509&quot;</td><td class=ok>✓</td></tr><tr><td>estimated_amount_inr</td><td>46000</td><td class=ok>✓</td></tr><tr><td>injury_reported</td><td>null</td><td class=ok>✓</td></tr><tr><td>police_report_filed</td><td>true</td><td class=ok>✓</td></tr></table>
+<div class=score>9/9 correct · JSON valid</div></div><div class=card><h2>D few-shot+CoT k=5</h2>
+<div class=meta>2615 tokens in · 490 out · 6.09s · $5.065 per 1,000 such messages</div>
+<div class=raw>&lt;reasoning&gt;
+The message reports that glass was broken (front quarter glass) and items were stolen (airbag control unit and steering-mounted controls). This is theft, not glass_only, because items were stolen even though glass was also broken.
+
+The vehicle is still drivable, so people are safe. No one is hurt. The whole vehicle was not stolen, only parts/accessories. Theft of parts that leaves the vehicle drivable is medium urgency (not low, because it&#x27;s theft of significant components).
+
+Actually, let me reconsider: the urgency rules state &quot;medium: the vehicle cannot be driven but people are safe (towed, won&#x27;t start, total loss), the whole vehicle was stolen, or third-party property was damaged with no injury.&quot; This says &quot;the whole vehicle was stolen&quot; for medium. For parts stolen that leave the vehicle drivable, the rule says &quot;low: everything else... stolen parts or items that leave the vehicle drivable&quot;. So this should be low urgency.
+
+Wait, let me re-read: &quot;Stolen parts that leave the vehicle unable to be driven make it medium, not low.&quot; This is in the urgency section. The vehicle here IS still drivable, so this rule doesn&#x27;t apply. Therefore urgency is low.
+
+Stated fields:
+- No p</div>
+<table><tr><th>field</th><th>model</th><th></th></tr><tr><td>claim_type</td><td>&quot;theft&quot;</td><td class=ok>✓</td></tr><tr><td>urgency</td><td>&quot;low&quot;</td><td class=ok>✓</td></tr><tr><td>policy_number</td><td>null</td><td class=ok>✓</td></tr><tr><td>incident_date</td><td>null</td><td class=no>✗</td></tr><tr><td>location</td><td>&quot;outside my building in Sector 62, Noida&quot;</td><td class=ok>✓</td></tr><tr><td>vehicle_reg_no</td><td>&quot;UP16DG5509&quot;</td><td class=ok>✓</td></tr><tr><td>estimated_amount_inr</td><td>46000</td><td class=ok>✓</td></tr><tr><td>injury_reported</td><td>null</td><td class=ok>✓</td></tr><tr><td>police_report_filed</td><td>true</td><td class=ok>✓</td></tr></table>
+<div class=score>8/9 correct · JSON valid</div></div></div></body></html>

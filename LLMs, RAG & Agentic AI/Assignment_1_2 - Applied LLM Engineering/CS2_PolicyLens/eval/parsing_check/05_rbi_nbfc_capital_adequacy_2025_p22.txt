@@ -1,0 +1,26 @@
+[TABLE]
+| Sr. No. |  | On-balance sheet items | Percentage weight |
+|---|---|---|---|
+|  |  | Provided further that for sl no.(e)(i) and (e)(ii) above the repayment threshold should be determined based on the sanctioned project debt. Additional debt, if any, sanctioned as a part of takeover of the loan or otherwise should be clubbed with previous loan(s) sanctioned against the project assets and/or cash flows to determine the repayment threshold. Provided further that, in case of exposures attracting a lower risk weight under the guidelines applicable up to March 31, 2026, but will be subject to higher risk weights in terms of sl no.(e)(i) and (e)(ii) above, NBFCs can continue to maintain the extant risk weights till the next review / renewal or March 31, 2027, whichever is earlier. |  |
+| (3) |  | Current assets / Other financial assets |  |
+|  | (a) | Stock on hire (net book value) | 100 |
+|  | (b) | Inter corporate loans / deposits | 100 |
+|  | (c) | Loans and advances fully secured against deposits held | 0 |
+|  | (d) | Loans to staff | 0 |
+|  | (e) | Other secured loans and advances considered good [Except at (6) below] | 100 |
+|  | (e)(i) | Consumer credit exposure categorised as retail loans, excluding housing loans, educational loans, vehicle loans, loans against gold jewellery and microfinance / SHG loans | 125 |
+|  | (e)(ii) | Credit card receivables | 125 |
+|  | (f) | Bills purchased / discounted | 100 |
+|  | (g) | Others (To be specified) | 100 |
+| (4) |  | Fixed assets (net of depreciation) |  |
+|  | (a) | Assets leased out (net book value) | 100 |
+|  | (b) | Premises | 100 |
+|  | (c) | Furniture and fixtures | 100 |
+| (5) |  | Other assets |  |
+|  | (a) | Income tax deducted at source (net of provision) | 0 |
+|  | (b) | Advance tax paid (net of provision) | 0 |
+|  | (c) | Interest due on Government securities | 0 |
+|  | (d) | Others (to be specified) (including ROU assets) | 100 |
+| (6) |  | Domestic sovereign |  |
+|  | (a) | Fund-based claims on the Central Government | 0 |
+|  | (b) | Direct loan / credit / overdraft exposure and investment in State Government securities | 0 |

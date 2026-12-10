@@ -1,0 +1,99 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1004 420" font-family="-apple-system, Helvetica Neue, Arial, sans-serif">
+  <defs>
+    <marker id="a" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#52514e"/>
+    </marker>
+    <style>
+      .box{fill:#f4f7fb;stroke:#c3cad6;stroke-width:1.2}
+      .acc{fill:#eaf2fd;stroke:#2a78d6;stroke-width:1.4}
+      .op{fill:#fff7ef;stroke:#eb6834;stroke-width:1.3}
+      .t{font-size:13px;font-weight:700;fill:#13233f}
+      .s{font-size:10.5px;fill:#52514e}
+      .l{stroke:#52514e;stroke-width:1.4;fill:none}
+      .d{stroke:#eb6834;stroke-width:1.3;fill:none;stroke-dasharray:5 4}
+      .h{font-size:11.5px;font-weight:700;fill:#898781;letter-spacing:.05em}
+    </style>
+  </defs>
+  <text x="18" y="22" class="h">INGEST · python ingest.py --input data/pdfs --manifest data/manifest.csv --collection policylens_v1</text>
+
+  <rect x="18" y="38" width="120" height="92" rx="8" class="box"/>
+  <text x="30" y="62" class="t">data/pdfs</text>
+  <text x="30" y="80" class="s">public PDFs</text>
+  <text x="30" y="95" class="s">+ manifest.csv (title,</text>
+  <text x="30" y="110" class="s">issuer, date, url,</text>
+  <text x="30" y="125" class="s">supersedes)</text>
+
+  <rect x="158" y="38" width="152" height="92" rx="8" class="acc"/>
+  <text x="170" y="62" class="t">1 · parse</text>
+  <text x="170" y="80" class="s">PyMuPDF blocks + fonts</text>
+  <text x="170" y="95" class="s">find_tables → markdown</text>
+  <text x="170" y="110" class="s">two-column reading order</text>
+  <text x="170" y="125" class="s">scan → Tesseract 300 dpi</text>
+
+  <rect x="330" y="38" width="136" height="92" rx="8" class="acc"/>
+  <text x="342" y="62" class="t">2 · clean</text>
+  <text x="342" y="80" class="s">running headers/footers</text>
+  <text x="342" y="95" class="s">page numbers</text>
+  <text x="342" y="110" class="s">hyphenation, NFKC</text>
+  <text x="342" y="125" class="s">every removal logged</text>
+
+  <rect x="486" y="38" width="158" height="92" rx="8" class="acc"/>
+  <text x="498" y="62" class="t">3 · chunk</text>
+  <text x="498" y="80" class="s">fixed: 500 tok, 100 overlap</text>
+  <text x="498" y="95" class="s">structure: headings and</text>
+  <text x="498" y="110" class="s">clauses, 300-800 tokens,</text>
+  <text x="498" y="125" class="s">tables kept whole</text>
+
+  <rect x="664" y="38" width="156" height="92" rx="8" class="acc"/>
+  <text x="676" y="62" class="t">4 · enrich</text>
+  <text x="676" y="80" class="s">doc_id, title, issuer, date</text>
+  <text x="676" y="95" class="s">page_start/end, section</text>
+  <text x="676" y="110" class="s">source_hash, supersedes</text>
+  <text x="676" y="125" class="s">is_current, has_table, ocr</text>
+
+  <rect x="840" y="38" width="146" height="92" rx="8" class="acc"/>
+  <text x="852" y="62" class="t">5 · embed</text>
+  <text x="852" y="80" class="s">nomic-embed-text-v1.5-Q</text>
+  <text x="852" y="95" class="s">768-d, 8192-token window</text>
+  <text x="852" y="110" class="s">ONNX, CPU, batches of 16</text>
+  <text x="852" y="125" class="s">retry + back-off, L2 norm</text>
+
+  <path d="M138 84 H156" class="l" marker-end="url(#a)"/>
+  <path d="M310 84 H328" class="l" marker-end="url(#a)"/>
+  <path d="M466 84 H484" class="l" marker-end="url(#a)"/>
+  <path d="M644 84 H662" class="l" marker-end="url(#a)"/>
+  <path d="M820 84 H838" class="l" marker-end="url(#a)"/>
+  <path d="M913 130 V170" class="l" marker-end="url(#a)"/>
+
+  <rect x="664" y="172" width="322" height="104" rx="8" class="acc"/>
+  <text x="676" y="196" class="t">6 · index · Qdrant, cosine</text>
+  <text x="676" y="215" class="s">policylens_v1 ← structure-aware chunks</text>
+  <text x="676" y="231" class="s">policylens_v1_fixed ← fixed-size chunks</text>
+  <text x="676" y="247" class="s">point id = uuid5(collection, doc, chunk, file hash)</text>
+  <text x="676" y="263" class="s">local mode = exact · server mode = HNSW (m 16)</text>
+
+  <rect x="18" y="172" width="626" height="104" rx="8" class="op"/>
+  <text x="30" y="196" class="t">7 · operate</text>
+  <text x="30" y="215" class="s">sha256 of every file vs the hash stored on its chunks → unchanged: skip · changed: delete old chunks, add new</text>
+  <text x="30" y="231" class="s">manifest "supersedes" → the old circular's chunks get is_current = false (search hides them by default)</text>
+  <text x="30" y="247" class="s">--prune → files withdrawn from the input are deleted · one bad file never stops the run</text>
+  <text x="30" y="263" class="s">logs/run*.log + JSON summary + error report · duplicate check over (doc_id, chunk_index) after every run</text>
+  <path d="M644 224 H662" class="d" marker-end="url(#a)"/>
+
+  <text x="18" y="304" class="h">QUERY · python search.py "cash disbursement limit for secured loans" --top_k 5 --filter issuer=RBI</text>
+  <rect x="18" y="338" width="200" height="66" rx="8" class="box"/>
+  <text x="30" y="360" class="t">question</text>
+  <text x="30" y="378" class="s">"search_query: " prefix,</text>
+  <text x="30" y="393" class="s">same embedder as the chunks</text>
+  <rect x="246" y="338" width="322" height="66" rx="8" class="box"/>
+  <text x="258" y="360" class="t">filter + cosine top-k</text>
+  <text x="258" y="378" class="s">issuer / doc_id / has_table / dates ...</text>
+  <text x="258" y="393" class="s">is_current = true unless --include-superseded</text>
+  <rect x="596" y="338" width="390" height="66" rx="8" class="box"/>
+  <text x="608" y="360" class="t">cited hits</text>
+  <text x="608" y="378" class="s">rank · score · title · page range · section · first 200 chars</text>
+  <text x="608" y="393" class="s">--show-page renders the cited page with the passage highlighted</text>
+  <path d="M218 371 H244" class="l" marker-end="url(#a)"/>
+  <path d="M568 371 H594" class="l" marker-end="url(#a)"/>
+  <path d="M825 276 V320 H407 V336" class="l" marker-end="url(#a)"/>
+</svg>

@@ -1,0 +1,7 @@
+{
+  "latency_sample": 500,
+  "p50_ms": 0.1917289919219911,
+  "p95_ms": 0.23491655010730023,
+  "cpu_seconds_per_million_one_core": 201.3809154741466,
+  "vocabulary_size": 12147
+}

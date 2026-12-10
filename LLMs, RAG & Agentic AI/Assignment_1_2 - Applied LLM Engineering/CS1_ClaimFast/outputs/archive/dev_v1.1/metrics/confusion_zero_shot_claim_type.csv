@@ -1,0 +1,7 @@
+gold \ predicted,own_damage,third_party_liability,theft,total_loss,glass_only,not_a_claim,INVALID
+own_damage,4,0,0,0,0,0,0
+third_party_liability,0,3,0,0,0,0,0
+theft,0,0,4,0,0,0,0
+total_loss,0,1,0,2,0,0,0
+glass_only,1,0,0,0,2,0,0
+not_a_claim,0,0,0,0,0,3,0

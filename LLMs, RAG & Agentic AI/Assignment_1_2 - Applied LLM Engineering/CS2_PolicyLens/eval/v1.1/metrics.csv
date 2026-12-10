@@ -1,0 +1,17 @@
+collection,subset,n,recall@3,recall@5,recall@10,mrr@10,mean_query_ms
+policylens_v1,all,25,0.52,0.72,0.84,0.532,27.8
+policylens_v1,type=direct,15,0.533,0.8,0.867,0.57,
+policylens_v1,type=paraphrased,5,0.6,0.8,0.8,0.507,
+policylens_v1,type=table,5,0.4,0.4,0.8,0.444,
+policylens_v1,text_type=scanned,4,0.0,0.5,0.75,0.148,
+policylens_v1,text_type=text-native,21,0.619,0.762,0.857,0.605,
+policylens_v1,layout=single,22,0.5,0.682,0.818,0.504,
+policylens_v1,layout=two-column,3,0.667,1.0,1.0,0.733,
+policylens_v1_fixed,all,25,0.64,0.64,0.88,0.445,25.8
+policylens_v1_fixed,type=direct,15,0.6,0.6,0.867,0.48,
+policylens_v1_fixed,type=paraphrased,5,0.4,0.4,0.8,0.251,
+policylens_v1_fixed,type=table,5,1.0,1.0,1.0,0.533,
+policylens_v1_fixed,text_type=scanned,4,0.25,0.25,0.5,0.167,
+policylens_v1_fixed,text_type=text-native,21,0.714,0.714,0.952,0.498,
+policylens_v1_fixed,layout=single,22,0.636,0.636,0.909,0.437,
+policylens_v1_fixed,layout=two-column,3,0.667,0.667,0.667,0.5,

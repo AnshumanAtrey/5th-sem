@@ -1,0 +1,55 @@
+# PolicyLens pipeline settings. Paths are relative to CS2_PolicyLens/.
+paths:
+  pdf_dir: data/pdfs
+  manifest: data/manifest.csv
+  index_dir: index              # Qdrant local storage, rebuilt by ingest.py (git-ignored)
+  log_dir: logs
+
+parse:
+  min_chars_native: 60          # fewer extractable characters than this on a page -> scanned, OCR it
+  ocr_dpi: 300
+  ocr_lang: eng+hin             # Gazette scans are bilingual: English-only OCR turns Hindi pages into junk (conf 32-39 vs 85-91)
+  garbled_case_flip_share: 0.12 # a text layer whose words flip case mid-word this often is junk -> OCR the page instead
+  ocr_min_conf: 60              # mean Tesseract word confidence below this -> page logged as low quality
+  heading_size_ratio: 1.15      # a short block this much larger than the body font is a heading
+
+clean:
+  edge_zone: 0.09               # top / bottom share of the page searched for running headers and footers
+  repeat_share: 0.3             # an edge line repeated on >= 30% of a document's pages is boilerplate
+                                # (bilingual gazettes: the English running head only sits on the English half)
+  max_devanagari_share: 0.5     # blocks that are mostly Hindi stay out of the English index (counted in the log)
+
+chunk:
+  tokenizer: cl100k_base        # tiktoken encoding used to measure chunk sizes
+  fixed:
+    size: 500                   # strategy 1: fixed token windows ...
+    overlap: 100                # ... with overlap
+  structure:
+    min_tokens: 300             # strategy 2: split at headings / numbered clauses, pack to 300-800 tokens,
+    max_tokens: 800             # tables kept whole (big ones split by rows with the header repeated)
+    table_max_tokens: 400       # tables bigger than this -> row groups of <= 400 tokens, header repeated, one chunk each
+
+embed:
+  model: nomic-ai/nomic-embed-text-v1.5-Q   # 768-d, 8192-token window, ONNX via fastembed, runs on CPU
+  dim: 768
+  doc_prefix: "search_document: "           # nomic is trained with task prefixes
+  query_prefix: "search_query: "
+  batch_size: 16                # chunks per embed call = the unit that is retried
+  onnx_batch: 1                 # sequences per forward pass: attention memory grows with batch x length^2
+                                # (16 -> 5.6 GB and swapping on this 8 GB laptop, 1 -> 0.8 GB and faster)
+  max_retries: 5
+  cache_dir: ~/.cache/fastembed
+  reference_price_usd_per_1m_tokens: 0.02   # hosted comparison only (OpenAI text-embedding-3-small list price)
+
+index:
+  distance: Cosine
+  collections:                  # one collection per chunking strategy, everything else identical
+    structure: policylens_v1
+    fixed: policylens_v1_fixed
+  hnsw: {m: 16, ef_construct: 100}   # used by a Qdrant server; local mode searches exactly
+
+retrieval:
+  candidates: 50                # dense / BM25 lists fused (and the pool the reranker picks from)
+  rrf_k: 60                     # reciprocal rank fusion constant
+  rerank_model: jinaai/jina-reranker-v1-turbo-en   # ONNX cross-encoder, 8K window (MiniLM would cut chunks at 512)
+  rerank_top: 20

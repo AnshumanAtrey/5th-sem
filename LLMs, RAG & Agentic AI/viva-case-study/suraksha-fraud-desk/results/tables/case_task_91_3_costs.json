@@ -1,0 +1,14 @@
+{
+  "monthly_cost_lr_inr": 300.0,
+  "monthly_cost_llm_inr": 92000.0,
+  "phishing_messages_per_month": 400000.0,
+  "extra_phishing_caught_per_month": 23999.999999999978,
+  "extra_cost_per_extra_catch_inr": 3.820833333333337,
+  "cascade_band": [
+    0.2,
+    0.8
+  ],
+  "cascade_share_to_llm": 0.12,
+  "monthly_cost_cascade_inr": 11340.0,
+  "cascade_saving_vs_llm": 0.8767391304347826
+}

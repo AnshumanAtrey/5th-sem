@@ -1,0 +1,6 @@
+model,phishing_recall_all,recall_bolewara_hinglish_2026,recall_scamshield_in_2026,false_alarm_on_normal_hinglish,n
+TF-IDF + LR,0.2087912087912088,0.27586206896551724,0.1774193548387097,0.0,117
+haiku-5-5 zero-shot,0.989010989010989,0.9655172413793104,1.0,0.0,117
+haiku-5-5 few-shot,1.0,1.0,1.0,0.0,117
+opus-5-5 zero-shot,1.0,1.0,1.0,0.0,117
+opus-5-5 few-shot,1.0,1.0,1.0,0.0,117
