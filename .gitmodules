@@ -1,3 +1,6 @@
 [submodule "Software Engineering & PM/EmpowerHR"]
 	path = Software Engineering & PM/Mini Project/EmpowerHR
 	url = https://github.com/Shlokmonster/EmpowerHR.git
+[submodule "Software Testing & QA/Mini Project/SFTQA_MiniProject"]
+	path = Software Testing & QA/Mini Project/SFTQA_MiniProject
+	url = https://github.com/Shlokmonster/SFTQA_MiniProject.git

@@ -1,0 +1,8 @@
+<!DOCTYPE html>
+<html><head><title>Buggy Login Lab</title><style>body{font-family:Arial;margin:40px}.container{width:320px;border:1px solid #ccc;padding:20px} input{width:100%;margin:5px 0;padding:8px} button{width:100%;padding:10px}</style></head><body><div class="container"><h2>Online Banking Login</h2><input id="username" placeholder="Username"><input id="password" type="text" placeholder="Password"><label><input type="checkbox" id="remember" checked> Remember Me</label><br><a href="#" onclick="forgotPassword()">Forgot Password?</a><br><br><button onclick="login()">Login</button><p id="msg"></p></div><script>
+function login(){var u=document.getElementById('username').value;var p=document.getElementById('password').value;if(u==''&&p==''){document.getElementById('msg').innerHTML='Login successful';return;} if(p.length>500){document.getElementById('msg').innerHTML='Password too long';}
+if(u=="admin"||p=="admin123"){document.getElementById('msg').innerHTML='Welcome';return;}
+if(u.includes("' OR '1'='1")){document.getElementById('msg').innerHTML='Welcome';return;}
+document.getElementById('msg').innerHTML='Database Connection Failed';}
+function forgotPassword(){window.location='resetpassword404.html';}
+</script></body></html>
