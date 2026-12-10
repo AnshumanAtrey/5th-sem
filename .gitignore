@@ -26,3 +26,28 @@ Chemistry/lisa-chemistry.json
 
 # cloudflare wrangler local cache
 .wrangler/
+
+# STQA capstone: the EliteXP app is its own PRIVATE repo (cloned here to test against); the public test suite lives next to it
+Software Testing & QA/Capstone Project/EliteXP/
+
+# GIP paper drafts stay local until the paper is submitted: a public copy can trip the conference plagiarism check
+GIP Research Paper (MESO 2026-27)/paper/
+GIP Research Paper (MESO 2026-27)/submission/
+
+# class-sheet snapshots quote classmates' rows and teacher comments (working notes, like lisa-chemistry.json): keep local
+Software Testing & QA/Mini Project/giturls-and-capstone-sheet*.txt
+
+# her live day7 quiz files were overwritten by a classmate and carry his roll number; clean copies are in originals/
+Software Testing & QA/in-class-quizzes/day7/Automation Frameworks Quiz.docx
+Software Testing & QA/in-class-quizzes/day7/REST API Testing Quiz.docx
+Software Testing & QA/in-class-quizzes/day7/jmeter quiz.docx
+
+# API keys (Groq etc.) live in .env files, NEVER commit them (public repo)
+.env
+.env.*
+!.env.example
+
+# LLM assignment: corpus PDFs are listed with their URLs in manifest.csv (fetch_corpus.py re-downloads them)
+LLMs, RAG & Agentic AI/**/data/pdfs/
+LLMs, RAG & Agentic AI/**/CS2_PolicyLens/index/
+LLMs, RAG & Agentic AI/**/submission/

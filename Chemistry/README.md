@@ -47,13 +47,16 @@ Notes:
 
 ## Pending
 
-- **Class Test** (12 marks, due **2026-10-17**) — not built. The question paper is not available
-  digitally (the Drive `Class Test` folder has only answer scans); get it from class, then it will be
-  built and uploaded the same way.
+- ~~**Class Test**~~ — **done 1 Dec 2026** (6 weeks late; due 17 Oct). No question paper was ever shared, so
+  the 32 questions (Sections A–E: MCQs, short answers, application, mechanisms, hybridisation) were rebuilt from
+  four classmates' scans in the Drive `Class Test` folder (same paper). Typed in
+  `Class Test/answers.html` → `answers.pdf`. Submitted on LISA (`6ab64412c7188ed4659a52b3`, now *submitted*) and
+  uploaded to the Drive `Class Test` folder as `Anshuman_Atrey_150096724029_Chemistry_Class_Test.pdf` (md5 OK,
+  anyone-with-link).
 - **Faculty feedback form** — https://forms.gle/ZHCpaSKZTvdS52aZ8 (status unknown).
 
 ## Status
 
-All 13 assignments and the certificate are **done and submitted**. Only the Class Test remains.
+All 13 assignments, the certificate and the Class Test are **done and submitted**.
 
 _Data companion: `lisa-chemistry.json` (questions, answers, LISA content IDs) — kept local._
