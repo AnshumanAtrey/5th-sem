@@ -1,0 +1,329 @@
+{
+ "summary": {
+  "total": 53,
+  "passed": 53,
+  "failed": 0,
+  "skipped": 0,
+  "seconds": 3.16
+ },
+ "tests": [
+  {
+   "id": "tests/test_crosscheck.py::test_matches_brute_force[ab]",
+   "outcome": "passed",
+   "seconds": 0.0818,
+   "doc": "3,000 random strings (length 0-40): Manacher gives exactly the brute-force O(n^3) answer."
+  },
+  {
+   "id": "tests/test_crosscheck.py::test_matches_brute_force[abc]",
+   "outcome": "passed",
+   "seconds": 0.0781,
+   "doc": "3,000 random strings (length 0-40): Manacher gives exactly the brute-force O(n^3) answer."
+  },
+  {
+   "id": "tests/test_crosscheck.py::test_matches_brute_force[abcdefghij]",
+   "outcome": "passed",
+   "seconds": 0.0694,
+   "doc": "3,000 random strings (length 0-40): Manacher gives exactly the brute-force O(n^3) answer."
+  },
+  {
+   "id": "tests/test_crosscheck.py::test_matches_expand_around_centre[ab]",
+   "outcome": "passed",
+   "seconds": 0.337,
+   "doc": "3,000 random strings (length 0-200): Manacher gives exactly the expand-around-centre answer."
+  },
+  {
+   "id": "tests/test_crosscheck.py::test_matches_expand_around_centre[abc]",
+   "outcome": "passed",
+   "seconds": 0.3008,
+   "doc": "3,000 random strings (length 0-200): Manacher gives exactly the expand-around-centre answer."
+  },
+  {
+   "id": "tests/test_crosscheck.py::test_matches_brute_force_on_chat_text_under_both_rules",
+   "outcome": "passed",
+   "seconds": 0.0823,
+   "doc": "Random chat-like text with case, spaces, punctuation and Hindi: same answer under both rules."
+  },
+  {
+   "id": "tests/test_large.py::test_million_identical_characters",
+   "outcome": "passed",
+   "seconds": 0.7334,
+   "doc": "1,000,000 copies of one letter: the whole message, with at most 2 x (2n + 3) comparisons."
+  },
+  {
+   "id": "tests/test_large.py::test_million_random_letters_runs_in_seconds",
+   "outcome": "passed",
+   "seconds": 0.8119,
+   "doc": "A 1,000,000-letter random message finishes in seconds (it would be ~10^12 steps for brute force)."
+  },
+  {
+   "id": "tests/test_large.py::test_large_random_matches_expand_around_centre",
+   "outcome": "passed",
+   "seconds": 0.1345,
+   "doc": "100,000 random characters: Manacher and expand-around-centre agree (random text is easy for both)."
+  },
+  {
+   "id": "tests/test_large.py::test_long_palindrome_hidden_in_noise",
+   "outcome": "passed",
+   "seconds": 0.19,
+   "doc": "A 20,001-letter palindrome buried in 200,000 random letters is found at the exact position."
+  },
+  {
+   "id": "tests/test_manacher.py::test_odd_length[xracecary-racecar]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Odd-length palindrome: the centre is a character."
+  },
+  {
+   "id": "tests/test_manacher.py::test_odd_length[aba-aba]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Odd-length palindrome: the centre is a character."
+  },
+  {
+   "id": "tests/test_manacher.py::test_odd_length[abcdcbz-bcdcb]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Odd-length palindrome: the centre is a character."
+  },
+  {
+   "id": "tests/test_manacher.py::test_even_length[xabbay-abba]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Even-length palindrome: the centre is the gap between two characters (a # in the transformed string)."
+  },
+  {
+   "id": "tests/test_manacher.py::test_even_length[aa-aa]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Even-length palindrome: the centre is the gap between two characters (a # in the transformed string)."
+  },
+  {
+   "id": "tests/test_manacher.py::test_even_length[cbbd-bb]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Even-length palindrome: the centre is the gap between two characters (a # in the transformed string)."
+  },
+  {
+   "id": "tests/test_manacher.py::test_empty",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Empty message: no palindrome, Span(-1, -1)."
+  },
+  {
+   "id": "tests/test_manacher.py::test_single_character",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "One character is a palindrome of length 1."
+  },
+  {
+   "id": "tests/test_manacher.py::test_two_different_characters",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "No repeated neighbour: the answer is the first character."
+  },
+  {
+   "id": "tests/test_manacher.py::test_no_palindrome_longer_than_one",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "All characters different: length 1, leftmost."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[1]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[2]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[3]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[4]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[5]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[10]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_all_same_character[11]",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A run of one character is entirely a palindrome, for odd and even n."
+  },
+  {
+   "id": "tests/test_manacher.py::test_whole_message_is_palindrome",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "The whole message is the answer."
+  },
+  {
+   "id": "tests/test_manacher.py::test_palindrome_at_start_and_at_end",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Palindromes touching either edge are found (the sentinels stop the expansion there)."
+  },
+  {
+   "id": "tests/test_manacher.py::test_tie_returns_leftmost",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Two palindromes of equal length: the leftmost wins, a stated and tested rule."
+  },
+  {
+   "id": "tests/test_manacher.py::test_radius_array_by_hand",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "The p[] array for \"abba\" matches the hand-worked table: L # a # b # b # a # R."
+  },
+  {
+   "id": "tests/test_manacher.py::test_radius_equals_original_length",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "p[i] in the transformed string equals the palindrome's length in the original string."
+  },
+  {
+   "id": "tests/test_manacher.py::test_comparisons_are_linear[aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa]",
+   "outcome": "passed",
+   "seconds": 0.0014,
+   "doc": "Character comparisons never exceed 2 x (2n + 3): the right edge only moves right (amortised O(n))."
+  },
+  {
+   "id": "tests/test_manacher.py::test_comparisons_are_linear[abababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababababab]",
+   "outcome": "passed",
+   "seconds": 0.0015,
+   "doc": "Character comparisons never exceed 2 x (2n + 3): the right edge only moves right (amortised O(n))."
+  },
+  {
+   "id": "tests/test_manacher.py::test_comparisons_are_linear[abcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcdeabcde]",
+   "outcome": "passed",
+   "seconds": 0.0008,
+   "doc": "Character comparisons never exceed 2 x (2n + 3): the right edge only moves right (amortised O(n))."
+  },
+  {
+   "id": "tests/test_manacher.py::test_comparisons_are_linear[abacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacabaabacaba]",
+   "outcome": "passed",
+   "seconds": 0.0015,
+   "doc": "Character comparisons never exceed 2 x (2n + 3): the right edge only moves right (amortised O(n))."
+  },
+  {
+   "id": "tests/test_parity_js.py::test_js_matches_python",
+   "outcome": "passed",
+   "seconds": 0.3276,
+   "doc": "2,000 messages (sample chat, Hindi, emoji, accents, random) x 2 rules: JS and Python agree on every field."
+  },
+  {
+   "id": "tests/test_rules.py::test_letters_rule_ignores_spaces_punctuation_case[Was it a car or a cat I saw?-Was it a car or a cat I saw-0-26]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Letters rule: spaces, punctuation and case are ignored; the span is reported in the original message."
+  },
+  {
+   "id": "tests/test_rules.py::test_letters_rule_ignores_spaces_punctuation_case[A man, a plan, a canal: Panama!-A man, a plan, a canal: Panama-0-29]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Letters rule: spaces, punctuation and case are ignored; the span is reported in the original message."
+  },
+  {
+   "id": "tests/test_rules.py::test_letters_rule_ignores_spaces_punctuation_case[Madam, I'm Adam-Madam, I'm Adam-0-14]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Letters rule: spaces, punctuation and case are ignored; the span is reported in the original message."
+  },
+  {
+   "id": "tests/test_rules.py::test_letters_rule_ignores_spaces_punctuation_case[Step on no pets!! the sign said it-Step on no pets-0-14]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Letters rule: spaces, punctuation and case are ignored; the span is reported in the original message."
+  },
+  {
+   "id": "tests/test_rules.py::test_letters_rule_ignores_spaces_punctuation_case[ok so... Never odd or even. bye-Never odd or even-9-25]",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Letters rule: spaces, punctuation and case are ignored; the span is reported in the original message."
+  },
+  {
+   "id": "tests/test_rules.py::test_span_never_starts_or_ends_on_skipped_characters",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "The reported span starts and ends on a counted letter, never on a space or punctuation mark."
+  },
+  {
+   "id": "tests/test_rules.py::test_exact_rule_counts_every_character",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Exact rule: spaces, punctuation and case all count, so the sentence palindrome is not found."
+  },
+  {
+   "id": "tests/test_rules.py::test_case_is_ignored_only_under_letters_rule",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "\"Noon\" is a palindrome under the letters rule, only \"oo\" under the exact rule."
+  },
+  {
+   "id": "tests/test_rules.py::test_digits_count_as_letters",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Digits are compared too: an OTP like 12321 is a palindrome."
+  },
+  {
+   "id": "tests/test_rules.py::test_emoji_are_skipped",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Emoji are symbols, not letters: \"wow 😂 wow\" reads as wowwow under the letters rule."
+  },
+  {
+   "id": "tests/test_rules.py::test_hindi_vowel_signs_stay_with_their_letter",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "Devanagari: मलयालम is म-ल-या-ल-म under the letters rule; letter by code point it is not a palindrome."
+  },
+  {
+   "id": "tests/test_rules.py::test_accented_letters_match_in_either_unicode_form",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "A precomposed é and e + combining accent are the same letter (NFC)."
+  },
+  {
+   "id": "tests/test_rules.py::test_message_without_letters",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Only punctuation and emoji: no palindrome under the letters rule (start = end = -1)."
+  },
+  {
+   "id": "tests/test_rules.py::test_empty_message",
+   "outcome": "passed",
+   "seconds": 0.0,
+   "doc": "Empty message under both rules: no palindrome."
+  },
+  {
+   "id": "tests/test_rules.py::test_unknown_rule_is_rejected",
+   "outcome": "passed",
+   "seconds": 0.0001,
+   "doc": "An unknown rule name raises an error instead of silently picking one."
+  },
+  {
+   "id": "tests/test_rules.py::test_random_messages_map_back_correctly",
+   "outcome": "passed",
+   "seconds": 0.0107,
+   "doc": "1,000 random chat-like messages: the reported slice, compared by the rule, is a palindrome."
+  }
+ ]
+}

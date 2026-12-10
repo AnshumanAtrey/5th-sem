@@ -1,0 +1,215 @@
+{
+ "python": "3.12.6",
+ "rows": [
+  {
+   "algorithm": "manacher",
+   "input": "worst",
+   "n": 100,
+   "seconds": 5.7e-05,
+   "comparisons": 400
+  },
+  {
+   "algorithm": "manacher",
+   "input": "worst",
+   "n": 1000,
+   "seconds": 0.000735,
+   "comparisons": 4000
+  },
+  {
+   "algorithm": "manacher",
+   "input": "worst",
+   "n": 10000,
+   "seconds": 0.010084,
+   "comparisons": 40000
+  },
+  {
+   "algorithm": "manacher",
+   "input": "worst",
+   "n": 100000,
+   "seconds": 0.075452,
+   "comparisons": 400000
+  },
+  {
+   "algorithm": "manacher",
+   "input": "worst",
+   "n": 1000000,
+   "seconds": 0.738102,
+   "comparisons": 4000000
+  },
+  {
+   "algorithm": "manacher",
+   "input": "laugh",
+   "n": 100,
+   "seconds": 5.1e-05,
+   "comparisons": 399
+  },
+  {
+   "algorithm": "manacher",
+   "input": "laugh",
+   "n": 1000,
+   "seconds": 0.000746,
+   "comparisons": 3999
+  },
+  {
+   "algorithm": "manacher",
+   "input": "laugh",
+   "n": 10000,
+   "seconds": 0.007308,
+   "comparisons": 39999
+  },
+  {
+   "algorithm": "manacher",
+   "input": "laugh",
+   "n": 100000,
+   "seconds": 0.073359,
+   "comparisons": 399999
+  },
+  {
+   "algorithm": "manacher",
+   "input": "laugh",
+   "n": 1000000,
+   "seconds": 0.73487,
+   "comparisons": 3999999
+  },
+  {
+   "algorithm": "manacher",
+   "input": "random",
+   "n": 100,
+   "seconds": 2.9e-05,
+   "comparisons": 307
+  },
+  {
+   "algorithm": "manacher",
+   "input": "random",
+   "n": 1000,
+   "seconds": 0.000388,
+   "comparisons": 3079
+  },
+  {
+   "algorithm": "manacher",
+   "input": "random",
+   "n": 10000,
+   "seconds": 0.004069,
+   "comparisons": 30725
+  },
+  {
+   "algorithm": "manacher",
+   "input": "random",
+   "n": 100000,
+   "seconds": 0.040974,
+   "comparisons": 307428
+  },
+  {
+   "algorithm": "manacher",
+   "input": "random",
+   "n": 1000000,
+   "seconds": 0.430562,
+   "comparisons": 3075161
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "worst",
+   "n": 100,
+   "seconds": 0.00026,
+   "comparisons": 5050
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "worst",
+   "n": 300,
+   "seconds": 0.002213,
+   "comparisons": 45150
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "worst",
+   "n": 1000,
+   "seconds": 0.027121,
+   "comparisons": 500500
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "worst",
+   "n": 3000,
+   "seconds": 0.250716,
+   "comparisons": 4501500
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "worst",
+   "n": 10000,
+   "seconds": 2.836671,
+   "comparisons": 50005000
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "laugh",
+   "n": 100,
+   "seconds": 0.000143,
+   "comparisons": 2649
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "laugh",
+   "n": 300,
+   "seconds": 0.001158,
+   "comparisons": 22949
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "laugh",
+   "n": 1000,
+   "seconds": 0.013687,
+   "comparisons": 251499
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "laugh",
+   "n": 3000,
+   "seconds": 0.126068,
+   "comparisons": 2254499
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "laugh",
+   "n": 10000,
+   "seconds": 1.415633,
+   "comparisons": 25014999
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "random",
+   "n": 100,
+   "seconds": 2.8e-05,
+   "comparisons": 303
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "random",
+   "n": 1000,
+   "seconds": 0.000338,
+   "comparisons": 3076
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "random",
+   "n": 10000,
+   "seconds": 0.003648,
+   "comparisons": 30742
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "random",
+   "n": 100000,
+   "seconds": 0.035777,
+   "comparisons": 307583
+  },
+  {
+   "algorithm": "expand_around_centre",
+   "input": "random",
+   "n": 1000000,
+   "seconds": 0.361823,
+   "comparisons": 3076725
+  }
+ ]
+}

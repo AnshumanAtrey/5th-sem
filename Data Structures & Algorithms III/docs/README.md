@@ -14,3 +14,7 @@ external 40: theory exam 20 · project viva 20 (end-sem exams 10-22 Dec 2026)
 ## practice
 
 where to practise for this subject, and which platforms pay: [`practice-platforms.md`](practice-platforms.md) (CSES problems mapped to every module, plus WorldQuant-style paid platforms).
+
+## project viva (11 Dec 2026): case study 31
+
+**Chat Message Palindrome Insights**, Manacher's algorithm, O(n): [`../viva-case-study/chat-palindrome-insights/`](../viva-case-study/chat-palindrome-insights/). It has the code, 53 tests, a benchmark, the report (`docs/report.md` plus a PDF), the viva notes and a demo website. The case brief is [`Case Study 31 - Chat Message Palindrome Insights.pdf`](Case%20Study%2031%20-%20Chat%20Message%20Palindrome%20Insights.pdf).

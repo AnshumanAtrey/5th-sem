@@ -1,0 +1,565 @@
+{
+ "letters": {
+  "rule": "letters",
+  "min_letters": 3,
+  "messages": 24,
+  "with_palindrome": 21,
+  "share": 0.875,
+  "top": [
+   {
+    "message": "Was it Eliot's toilet I saw?",
+    "rule": "letters",
+    "start": 0,
+    "end": 26,
+    "palindrome": "Was it Eliot's toilet I saw",
+    "letters": 21,
+    "compared": "wasiteliotstoiletisaw"
+   },
+   {
+    "message": "Was it a car or a cat I saw? 😹",
+    "rule": "letters",
+    "start": 0,
+    "end": 26,
+    "palindrome": "Was it a car or a cat I saw",
+    "letters": 19,
+    "compared": "wasitacaroracatisaw"
+   },
+   {
+    "message": "Mr. Owl ate my metal worm 🐛",
+    "rule": "letters",
+    "start": 0,
+    "end": 24,
+    "palindrome": "Mr. Owl ate my metal worm",
+    "letters": 19,
+    "compared": "mrowlatemymetalworm"
+   },
+   {
+    "message": "Never odd or even. that's the rule",
+    "rule": "letters",
+    "start": 0,
+    "end": 16,
+    "palindrome": "Never odd or even",
+    "letters": 14,
+    "compared": "neveroddoreven"
+   },
+   {
+    "message": "racecar 🏎️ racecar",
+    "rule": "letters",
+    "start": 0,
+    "end": 17,
+    "palindrome": "racecar 🏎️ racecar",
+    "letters": 14,
+    "compared": "racecarracecar"
+   }
+  ],
+  "length_histogram": {
+   "4": 1,
+   "5": 6,
+   "7": 3,
+   "9": 1,
+   "11": 2,
+   "12": 2,
+   "13": 1,
+   "14": 2,
+   "19": 2,
+   "21": 1
+  },
+  "rows": [
+   {
+    "message": "wow, did you see the results? nitin topped again",
+    "rule": "letters",
+    "start": 30,
+    "end": 34,
+    "palindrome": "nitin",
+    "letters": 5,
+    "compared": "nitin"
+   },
+   {
+    "message": "Madam, I'm Adam. jk it's Riya 😂",
+    "rule": "letters",
+    "start": 0,
+    "end": 14,
+    "palindrome": "Madam, I'm Adam",
+    "letters": 11,
+    "compared": "madamimadam"
+   },
+   {
+    "message": "bro my OTP is 12321, don't share it lol",
+    "rule": "letters",
+    "start": 14,
+    "end": 18,
+    "palindrome": "12321",
+    "letters": 5,
+    "compared": "12321"
+   },
+   {
+    "message": "Was it a car or a cat I saw? 😹",
+    "rule": "letters",
+    "start": 0,
+    "end": 26,
+    "palindrome": "Was it a car or a cat I saw",
+    "letters": 19,
+    "compared": "wasitacaroracatisaw"
+   },
+   {
+    "message": "kayak trip on Saturday? level 2 rapids only",
+    "rule": "letters",
+    "start": 0,
+    "end": 4,
+    "palindrome": "kayak",
+    "letters": 5,
+    "compared": "kayak"
+   },
+   {
+    "message": "मलयालम बोलते हो क्या?",
+    "rule": "letters",
+    "start": 0,
+    "end": 5,
+    "palindrome": "मलयालम",
+    "letters": 5,
+    "compared": "मलयालम"
+   },
+   {
+    "message": "noon meeting at 12:21, ok?",
+    "rule": "letters",
+    "start": 0,
+    "end": 3,
+    "palindrome": "noon",
+    "letters": 4,
+    "compared": "noon"
+   },
+   {
+    "message": "Never odd or even. that's the rule",
+    "rule": "letters",
+    "start": 0,
+    "end": 16,
+    "palindrome": "Never odd or even",
+    "letters": 14,
+    "compared": "neveroddoreven"
+   },
+   {
+    "message": "aibohphobia is the fear of palindromes, ironic right",
+    "rule": "letters",
+    "start": 0,
+    "end": 10,
+    "palindrome": "aibohphobia",
+    "letters": 11,
+    "compared": "aibohphobia"
+   },
+   {
+    "message": "Step on no pets!! the sign at the vet said it",
+    "rule": "letters",
+    "start": 0,
+    "end": 14,
+    "palindrome": "Step on no pets",
+    "letters": 12,
+    "compared": "steponnopets"
+   },
+   {
+    "message": "taco cat for lunch?",
+    "rule": "letters",
+    "start": 0,
+    "end": 7,
+    "palindrome": "taco cat",
+    "letters": 7,
+    "compared": "tacocat"
+   },
+   {
+    "message": "A Santa at NASA? new username unlocked",
+    "rule": "letters",
+    "start": 0,
+    "end": 14,
+    "palindrome": "A Santa at NASA",
+    "letters": 12,
+    "compared": "asantaatnasa"
+   },
+   {
+    "message": "Mr. Owl ate my metal worm 🐛",
+    "rule": "letters",
+    "start": 0,
+    "end": 24,
+    "palindrome": "Mr. Owl ate my metal worm",
+    "letters": 19,
+    "compared": "mrowlatemymetalworm"
+   },
+   {
+    "message": "refer to the civic centre doc",
+    "rule": "letters",
+    "start": 0,
+    "end": 4,
+    "palindrome": "refer",
+    "letters": 5,
+    "compared": "refer"
+   },
+   {
+    "message": "Don't nod. just listen",
+    "rule": "letters",
+    "start": 0,
+    "end": 8,
+    "palindrome": "Don't nod",
+    "letters": 7,
+    "compared": "dontnod"
+   },
+   {
+    "message": "hannah sent the redivider file",
+    "rule": "letters",
+    "start": 16,
+    "end": 24,
+    "palindrome": "redivider",
+    "letters": 9,
+    "compared": "redivider"
+   },
+   {
+    "message": "ok see you at 8",
+    "rule": "letters",
+    "start": 4,
+    "end": 5,
+    "palindrome": "ee",
+    "letters": 2,
+    "compared": "ee"
+   },
+   {
+    "message": "anyone up?? 🫠",
+    "rule": "letters",
+    "start": 0,
+    "end": 0,
+    "palindrome": "a",
+    "letters": 1,
+    "compared": "a"
+   },
+   {
+    "message": "Was it Eliot's toilet I saw?",
+    "rule": "letters",
+    "start": 0,
+    "end": 26,
+    "palindrome": "Was it Eliot's toilet I saw",
+    "letters": 21,
+    "compared": "wasiteliotstoiletisaw"
+   },
+   {
+    "message": "racecar 🏎️ racecar",
+    "rule": "letters",
+    "start": 0,
+    "end": 17,
+    "palindrome": "racecar 🏎️ racecar",
+    "letters": 14,
+    "compared": "racecarracecar"
+   },
+   {
+    "message": "deified, reviled, repaid, whatever",
+    "rule": "letters",
+    "start": 0,
+    "end": 6,
+    "palindrome": "deified",
+    "letters": 7,
+    "compared": "deified"
+   },
+   {
+    "message": "sab theek hai, kal milte hain",
+    "rule": "letters",
+    "start": 6,
+    "end": 7,
+    "palindrome": "ee",
+    "letters": 2,
+    "compared": "ee"
+   },
+   {
+    "message": "gg, rotor broke in the drone again 😭",
+    "rule": "letters",
+    "start": 4,
+    "end": 8,
+    "palindrome": "rotor",
+    "letters": 5,
+    "compared": "rotor"
+   },
+   {
+    "message": "Rise to vote, sir.",
+    "rule": "letters",
+    "start": 0,
+    "end": 16,
+    "palindrome": "Rise to vote, sir",
+    "letters": 13,
+    "compared": "risetovotesir"
+   }
+  ]
+ },
+ "exact": {
+  "rule": "exact",
+  "min_letters": 3,
+  "messages": 24,
+  "with_palindrome": 16,
+  "share": 0.6667,
+  "top": [
+   {
+    "message": "Step on no pets!! the sign at the vet said it",
+    "rule": "exact",
+    "start": 1,
+    "end": 13,
+    "palindrome": "tep on no pet",
+    "letters": 13,
+    "compared": "tep on no pet"
+   },
+   {
+    "message": "aibohphobia is the fear of palindromes, ironic right",
+    "rule": "exact",
+    "start": 0,
+    "end": 10,
+    "palindrome": "aibohphobia",
+    "letters": 11,
+    "compared": "aibohphobia"
+   },
+   {
+    "message": "hannah sent the redivider file",
+    "rule": "exact",
+    "start": 15,
+    "end": 25,
+    "palindrome": " redivider ",
+    "letters": 11,
+    "compared": " redivider "
+   },
+   {
+    "message": "wow, did you see the results? nitin topped again",
+    "rule": "exact",
+    "start": 29,
+    "end": 35,
+    "palindrome": " nitin ",
+    "letters": 7,
+    "compared": " nitin "
+   },
+   {
+    "message": "kayak trip on Saturday? level 2 rapids only",
+    "rule": "exact",
+    "start": 23,
+    "end": 29,
+    "palindrome": " level ",
+    "letters": 7,
+    "compared": " level "
+   }
+  ],
+  "length_histogram": {
+   "3": 4,
+   "5": 3,
+   "7": 6,
+   "11": 2,
+   "13": 1
+  },
+  "rows": [
+   {
+    "message": "wow, did you see the results? nitin topped again",
+    "rule": "exact",
+    "start": 29,
+    "end": 35,
+    "palindrome": " nitin ",
+    "letters": 7,
+    "compared": " nitin "
+   },
+   {
+    "message": "Madam, I'm Adam. jk it's Riya 😂",
+    "rule": "exact",
+    "start": 1,
+    "end": 3,
+    "palindrome": "ada",
+    "letters": 3,
+    "compared": "ada"
+   },
+   {
+    "message": "bro my OTP is 12321, don't share it lol",
+    "rule": "exact",
+    "start": 14,
+    "end": 18,
+    "palindrome": "12321",
+    "letters": 5,
+    "compared": "12321"
+   },
+   {
+    "message": "Was it a car or a cat I saw? 😹",
+    "rule": "exact",
+    "start": 6,
+    "end": 8,
+    "palindrome": " a ",
+    "letters": 3,
+    "compared": " a "
+   },
+   {
+    "message": "kayak trip on Saturday? level 2 rapids only",
+    "rule": "exact",
+    "start": 23,
+    "end": 29,
+    "palindrome": " level ",
+    "letters": 7,
+    "compared": " level "
+   },
+   {
+    "message": "मलयालम बोलते हो क्या?",
+    "rule": "exact",
+    "start": 0,
+    "end": 0,
+    "palindrome": "म",
+    "letters": 1,
+    "compared": "म"
+   },
+   {
+    "message": "noon meeting at 12:21, ok?",
+    "rule": "exact",
+    "start": 16,
+    "end": 20,
+    "palindrome": "12:21",
+    "letters": 5,
+    "compared": "12:21"
+   },
+   {
+    "message": "Never odd or even. that's the rule",
+    "rule": "exact",
+    "start": 1,
+    "end": 3,
+    "palindrome": "eve",
+    "letters": 3,
+    "compared": "eve"
+   },
+   {
+    "message": "aibohphobia is the fear of palindromes, ironic right",
+    "rule": "exact",
+    "start": 0,
+    "end": 10,
+    "palindrome": "aibohphobia",
+    "letters": 11,
+    "compared": "aibohphobia"
+   },
+   {
+    "message": "Step on no pets!! the sign at the vet said it",
+    "rule": "exact",
+    "start": 1,
+    "end": 13,
+    "palindrome": "tep on no pet",
+    "letters": 13,
+    "compared": "tep on no pet"
+   },
+   {
+    "message": "taco cat for lunch?",
+    "rule": "exact",
+    "start": 0,
+    "end": 0,
+    "palindrome": "t",
+    "letters": 1,
+    "compared": "t"
+   },
+   {
+    "message": "A Santa at NASA? new username unlocked",
+    "rule": "exact",
+    "start": 5,
+    "end": 9,
+    "palindrome": "ta at",
+    "letters": 5,
+    "compared": "ta at"
+   },
+   {
+    "message": "Mr. Owl ate my metal worm 🐛",
+    "rule": "exact",
+    "start": 0,
+    "end": 0,
+    "palindrome": "M",
+    "letters": 1,
+    "compared": "M"
+   },
+   {
+    "message": "refer to the civic centre doc",
+    "rule": "exact",
+    "start": 12,
+    "end": 18,
+    "palindrome": " civic ",
+    "letters": 7,
+    "compared": " civic "
+   },
+   {
+    "message": "Don't nod. just listen",
+    "rule": "exact",
+    "start": 0,
+    "end": 0,
+    "palindrome": "D",
+    "letters": 1,
+    "compared": "D"
+   },
+   {
+    "message": "hannah sent the redivider file",
+    "rule": "exact",
+    "start": 15,
+    "end": 25,
+    "palindrome": " redivider ",
+    "letters": 11,
+    "compared": " redivider "
+   },
+   {
+    "message": "ok see you at 8",
+    "rule": "exact",
+    "start": 4,
+    "end": 5,
+    "palindrome": "ee",
+    "letters": 2,
+    "compared": "ee"
+   },
+   {
+    "message": "anyone up?? 🫠",
+    "rule": "exact",
+    "start": 9,
+    "end": 10,
+    "palindrome": "??",
+    "letters": 2,
+    "compared": "??"
+   },
+   {
+    "message": "Was it Eliot's toilet I saw?",
+    "rule": "exact",
+    "start": 21,
+    "end": 23,
+    "palindrome": " I ",
+    "letters": 3,
+    "compared": " I "
+   },
+   {
+    "message": "racecar 🏎️ racecar",
+    "rule": "exact",
+    "start": 0,
+    "end": 6,
+    "palindrome": "racecar",
+    "letters": 7,
+    "compared": "racecar"
+   },
+   {
+    "message": "deified, reviled, repaid, whatever",
+    "rule": "exact",
+    "start": 0,
+    "end": 6,
+    "palindrome": "deified",
+    "letters": 7,
+    "compared": "deified"
+   },
+   {
+    "message": "sab theek hai, kal milte hain",
+    "rule": "exact",
+    "start": 6,
+    "end": 7,
+    "palindrome": "ee",
+    "letters": 2,
+    "compared": "ee"
+   },
+   {
+    "message": "gg, rotor broke in the drone again 😭",
+    "rule": "exact",
+    "start": 3,
+    "end": 9,
+    "palindrome": " rotor ",
+    "letters": 7,
+    "compared": " rotor "
+   },
+   {
+    "message": "Rise to vote, sir.",
+    "rule": "exact",
+    "start": 0,
+    "end": 0,
+    "palindrome": "R",
+    "letters": 1,
+    "compared": "R"
+   }
+  ]
+ }
+}
